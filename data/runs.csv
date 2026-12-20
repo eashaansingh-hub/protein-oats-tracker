@@ -3,3 +3,4 @@ run_id,run_ts_ist,run_type,status,product_rows,search_rows,message
 2026-12-20T23:32,2026-12-20 23:32,manual,FAILED,0,0,HTTPError: HTTP Error 401: Unauthorized
 2026-12-20T23:34,2026-12-20 23:34,manual,FAILED,0,0,HTTPError: HTTP Error 401: Unauthorized
 2026-12-20T23:49,2026-12-20 23:49,manual,FAILED,0,0,RuntimeError: Apify rejected the token (HTTP 401); copy the Personal API token from Apify > Settings > API & Integrations
+2026-12-20T23:54,2026-12-20 23:54,manual,SUCCEEDED,13,60,"products run SUCCEEDED, search run SUCCEEDED"
