@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_ist": "2026-12-20 23:27",
+  "generated_at_ist": "2026-12-20 23:32",
   "category": "Protein Oats",
   "marketplace": "amazon.in",
   "keywords": [
@@ -18,10 +18,10 @@
   ],
   "last_success": "Day 0 (19-20 Dec)",
   "last_attempt": {
-   "run_id": "2026-12-20T00:00",
-   "status": "SUCCEEDED",
-   "message": "Day-0 baseline snapshot (19-20 Dec 2026, Task 1)",
-   "type": "day0"
+   "run_id": "2026-12-20T23:32",
+   "status": "FAILED",
+   "message": "HTTPError: HTTP Error 401: Unauthorized",
+   "type": "manual"
   },
   "curve": {
    "a": 4454271.6338,
