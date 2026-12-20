@@ -1,3 +1,4 @@
 run_id,run_ts_ist,run_type,status,product_rows,search_rows,message
 2026-12-20T00:00,2026-12-20 00:00,day0,SUCCEEDED,13,60,"Day-0 baseline snapshot (19-20 Dec 2026, Task 1)"
 2026-12-20T23:32,2026-12-20 23:32,manual,FAILED,0,0,HTTPError: HTTP Error 401: Unauthorized
+2026-12-20T23:34,2026-12-20 23:34,manual,FAILED,0,0,HTTPError: HTTP Error 401: Unauthorized
