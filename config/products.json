@@ -1,0 +1,187 @@
+{
+  "_readme": "Human-in-the-loop file. Edit this to change what is tracked. protein_g_per_100g and pack_g come from the listing (title, bullets or back-of-pack); MRP and price are scraped every run. Set 'tier' to 'top10' or 'reserve'. To track another keyword, change 'keywords' and the product list. 'variant_asins' are other pack sizes of the same product; they are not counted as new entrants.",
+  "marketplace": "amazon.in",
+  "category_name": "Protein Oats",
+  "keywords": [
+    "protein oats",
+    "high protein oats"
+  ],
+  "search_depth": 30,
+  "max_charge_usd_per_run": 0.1,
+  "alert_rules": {
+    "price_move_pct": 10,
+    "bsr_improvement_pct": 30,
+    "bsr_lookback_days": 7
+  },
+  "products": [
+    {
+      "asin": "B0CWH4NT7V",
+      "tier": "top10",
+      "brand": "Pintola",
+      "label": "Pintola 26g Dark Chocolate",
+      "short": "Pintola Dark Choc",
+      "flavour": "Dark Chocolate",
+      "protein_g_per_100g": 26,
+      "pack_g": 1000,
+      "protein_source": "title + bullets (per 100g)",
+      "variant_asins": [
+        "B0H883HFPF"
+      ]
+    },
+    {
+      "asin": "B0FPLDFK2W",
+      "tier": "top10",
+      "brand": "Yogabar",
+      "label": "Yogabar 26% Dark Chocolate",
+      "short": "Yogabar Dark Choc",
+      "flavour": "Dark Chocolate",
+      "protein_g_per_100g": 26,
+      "pack_g": 1000,
+      "protein_source": "title (26%)",
+      "variant_asins": [
+        "B0H4GNR2YT"
+      ]
+    },
+    {
+      "asin": "B0BL3MTSSB",
+      "tier": "top10",
+      "brand": "Alpino",
+      "label": "Alpino 25% Chocolate",
+      "short": "Alpino 25% Choc",
+      "flavour": "Chocolate",
+      "protein_g_per_100g": 25,
+      "pack_g": 1000,
+      "protein_source": "title (25%)",
+      "variant_asins": []
+    },
+    {
+      "asin": "B0GGHLBJL3",
+      "tier": "top10",
+      "brand": "Saffola",
+      "label": "Saffola 25g High Protein",
+      "short": "Saffola 25g",
+      "flavour": "Almond, Raisin & Seeds",
+      "protein_g_per_100g": 25,
+      "pack_g": 1000,
+      "protein_source": "title (25g)",
+      "variant_asins": []
+    },
+    {
+      "asin": "B0CZ44ZMK1",
+      "tier": "top10",
+      "brand": "Doctor's Choice",
+      "label": "Doctor's Choice 28g Dark Choco Berry",
+      "short": "Doctor's Choice",
+      "flavour": "Dark Choco Berry",
+      "protein_g_per_100g": 28,
+      "pack_g": 750,
+      "protein_source": "title (28g)",
+      "variant_asins": []
+    },
+    {
+      "asin": "B0FPLDFD5R",
+      "tier": "top10",
+      "brand": "Yogabar",
+      "label": "Yogabar 26% Fruits, Nuts & Seeds",
+      "short": "Yogabar Fruit & Nut",
+      "flavour": "Fruits, Nuts & Seeds",
+      "protein_g_per_100g": 26,
+      "pack_g": 1000,
+      "protein_source": "title (26%)",
+      "variant_asins": []
+    },
+    {
+      "asin": "B0FDKL45FN",
+      "tier": "top10",
+      "brand": "Alpino",
+      "label": "Alpino 27% Dark Chocolate",
+      "short": "Alpino 27% Dark Choc",
+      "flavour": "Dark Chocolate",
+      "protein_g_per_100g": 27,
+      "pack_g": 1000,
+      "protein_source": "title (27%)",
+      "variant_asins": [
+        "B0GMQ4JP6G"
+      ]
+    },
+    {
+      "asin": "B0GWCX9YTL",
+      "tier": "top10",
+      "brand": "MuscleBlaze",
+      "label": "MuscleBlaze Cocoa Rich Chocolate",
+      "short": "MuscleBlaze Cocoa",
+      "flavour": "Cocoa Rich Chocolate",
+      "protein_g_per_100g": 26,
+      "pack_g": 1000,
+      "protein_source": "bullets say 26g 'per serving'; per-100g to verify on pack",
+      "variant_asins": [
+        "B0GX5SJRWL"
+      ]
+    },
+    {
+      "asin": "B0G5YYJDBT",
+      "tier": "top10",
+      "brand": "Pintola",
+      "label": "Pintola 26g Masala Oats",
+      "short": "Pintola Masala",
+      "flavour": "Magic Masala (savoury)",
+      "protein_g_per_100g": 26,
+      "pack_g": 750,
+      "protein_source": "title (26g)",
+      "variant_asins": []
+    },
+    {
+      "asin": "B0GF9GQVL5",
+      "tier": "top10",
+      "brand": "PRO.FITNESS",
+      "label": "PRO.FITNESS 27g Dark Chocolate",
+      "short": "PRO.FITNESS 27g",
+      "flavour": "Dark Chocolate",
+      "protein_g_per_100g": 27,
+      "pack_g": 900,
+      "protein_source": "title (27g)",
+      "variant_asins": [
+        "B0F6NMZHNH"
+      ]
+    },
+    {
+      "asin": "B0HDVHXDGB",
+      "tier": "reserve",
+      "brand": "True Elements",
+      "label": "True Elements 28g Dark Chocolate",
+      "short": "True Elements 28g",
+      "flavour": "Dark Chocolate",
+      "protein_g_per_100g": 28,
+      "pack_g": 1000,
+      "protein_source": "title (28g)",
+      "variant_asins": []
+    },
+    {
+      "asin": "B0CGDW2SFS",
+      "tier": "reserve",
+      "brand": "MuscleBlaze",
+      "label": "MuscleBlaze Fit Unflavoured",
+      "short": "MuscleBlaze Fit",
+      "flavour": "Unflavoured",
+      "protein_g_per_100g": null,
+      "pack_g": 1000,
+      "protein_source": "not stated in title; verify on pack",
+      "variant_asins": []
+    },
+    {
+      "asin": "B0FPLHX4LB",
+      "tier": "reserve",
+      "brand": "Yogabar",
+      "label": "Yogabar 26% Kesar Pista Kulfi",
+      "short": "Yogabar Kesar Pista",
+      "flavour": "Kesar Pista Kulfi",
+      "protein_g_per_100g": 26,
+      "pack_g": 1000,
+      "protein_source": "title (26%)",
+      "variant_asins": [
+        "B0G5XFX5LJ",
+        "B0G5X9YNCY"
+      ]
+    }
+  ]
+}

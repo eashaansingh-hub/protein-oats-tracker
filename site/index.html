@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protein Oats Tracker · Amazon India</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f6f4; --surface:#ffffff; --surface-2:#f0f0ec; --border:#e3e3de;
+  --text:#191919; --text-2:#5f5f5a; --text-3:#8a8a84;
+  --accent:#257de0; --accent-soft:#e3effc;
+  --good:#0b7a24; --good-soft:#e2f3e5; --warn:#a86a00; --warn-soft:#fbf0d9;
+  --crit:#c3302f; --crit-soft:#fbe4e3; --info:#2370cd; --info-soft:#e3effc;
+  --grid:#ececea;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme: dark;
+    --bg:#121212; --surface:#1b1b1b; --surface-2:#242424; --border:#2f2f2f;
+    --text:#efefef; --text-2:#a8a8a8; --text-3:#7c7c7c;
+    --accent:#338ced; --accent-soft:#1b2a3d;
+    --good:#3fbf5a; --good-soft:#18301d; --warn:#e3a33a; --warn-soft:#33281a;
+    --crit:#f07170; --crit-soft:#3a1e1e; --info:#5aa2f0; --info-soft:#1b2a3d;
+    --grid:#2a2a2a;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
+h2{font-size:16px;margin:0 0 12px}
+h3{font-size:13px;margin:0 0 8px;color:var(--text-2);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.sub{color:var(--text-2);margin:0}
+.top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start;margin-bottom:18px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;border:1px solid var(--border);background:var(--surface)}
+.pill.ok{color:var(--good);background:var(--good-soft);border-color:transparent}
+.pill.bad{color:var(--crit);background:var(--crit-soft);border-color:transparent}
+.runs{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.run{font-size:12px;padding:3px 8px;border-radius:6px;background:var(--surface-2);color:var(--text-2)}
+.run.latest{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.grid{display:grid;gap:14px}
+.kpis{grid-template-columns:repeat(4,1fr);margin-bottom:14px}
+.two{grid-template-columns:1fr 1fr;margin-bottom:14px}
+.three{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);margin-bottom:14px}
+.card{min-width:0}
+#pick{max-width:62%}
+@media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.two,.three{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
+.kpi .v{font-size:24px;font-weight:700;letter-spacing:-.01em;margin:2px 0}
+.kpi .n{color:var(--text-2);font-size:12px}
+.alert{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--border)}
+.alert:first-of-type{border-top:0}
+.tag{flex:none;font-size:11px;font-weight:700;padding:2px 7px;border-radius:5px;height:fit-content;white-space:nowrap}
+.tag.critical{color:var(--crit);background:var(--crit-soft)}
+.tag.warning{color:var(--warn);background:var(--warn-soft)}
+.tag.info{color:var(--info);background:var(--info-soft)}
+.alert b{font-weight:600}
+.muted{color:var(--text-3)}
+ul.sw{margin:0;padding-left:18px}
+ul.sw li{margin:0 0 8px}
+.chartbox{position:relative;height:240px}
+.chartbox.tall{height:320px}
+select{font:inherit;padding:5px 8px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:12px;border-bottom:1px solid var(--border)}
+.tab{border:0;background:none;font:inherit;font-weight:600;color:var(--text-2);padding:8px 12px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab.on{color:var(--text);border-bottom-color:var(--accent)}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--border);white-space:nowrap}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--text-2);font-weight:600;cursor:pointer;user-select:none}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--surface)}
+td.l,th.l{text-align:left}
+tr.reserve td{color:var(--text-2)}
+.up{color:var(--good)} .down{color:var(--crit)}
+.chip{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;background:var(--surface-2);color:var(--text-2);margin-left:4px}
+.so{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--surface-2);color:var(--text-2);font-size:13px}
+.so b{color:var(--text)}
+details{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-top:14px}
+details summary{cursor:pointer;font-weight:600}
+details .body{margin-top:12px;color:var(--text-2)}
+details .body h4{color:var(--text);margin:14px 0 4px;font-size:14px}
+details .body p,details .body li{margin:4px 0}
+a{color:var(--accent)}
+.foot{margin-top:18px;color:var(--text-3);font-size:12px}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--text-2);margin-top:6px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Protein Oats on Amazon India: Top-10 Competitor Tracker</h1>
+      <p class="sub" id="subtitle">Loading…</p>
+      <div class="runs" id="runs"></div>
+    </div>
+    <div style="text-align:right">
+      <span class="pill" id="status">…</span>
+      <div class="muted" style="font-size:12px;margin-top:6px" id="gen"></div>
+    </div>
+  </div>
+
+  <div class="grid kpis" id="kpis"></div>
+
+  <div class="grid two">
+    <div class="card"><h2>Alerts <span class="muted" id="alertcount" style="font-weight:400"></span></h2><div id="alerts"></div></div>
+    <div class="card"><h2>So what for NPD</h2><ul class="sw" id="sowhat"></ul></div>
+  </div>
+
+  <div class="grid three">
+    <div class="card">
+      <h2>Protein-per-rupee map</h2>
+      <div class="chartbox tall"><canvas id="scatter" aria-label="Protein per 100 g against price per kg for each tracked product"></canvas></div>
+      <div class="legend"><span><span class="dot" style="background:var(--accent)"></span>Top 10 (bubble size = est. revenue)</span><span><span class="dot" style="background:var(--text-3)"></span>Reserve</span></div>
+    </div>
+    <div class="card">
+      <h2>Share of top-10 revenue (est.)</h2>
+      <div class="chartbox tall"><canvas id="share" aria-label="Estimated share of top-10 monthly revenue"></canvas></div>
+    </div>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px">
+        <h2 style="margin:0">Trend</h2><select id="pick" aria-label="Product"></select>
+      </div>
+      <h3>Price (Rs)</h3>
+      <div class="chartbox" style="height:120px"><canvas id="tPrice"></canvas></div>
+      <h3 style="margin-top:10px">Grocery BSR (lower is better)</h3>
+      <div class="chartbox" style="height:120px"><canvas id="tBsr"></canvas></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="tabs" id="tabs"></div>
+    <div class="tablewrap" id="table"></div>
+    <div class="so" id="tableSo"></div>
+  </div>
+
+  <details>
+    <summary>How this tracker works (inputs, method, limits)</summary>
+    <div class="body" id="how"></div>
+  </details>
+
+  <div class="foot" id="foot"></div>
+</div>
+
+<script src="vendor/chart.umd.min.js"></script>
+<script>
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fmtN = v => v==null ? "–" : v >= 1e5 ? (v/1e3).toFixed(0)+"K" : v >= 1e3 ? (v/1e3).toFixed(1).replace(/\.0$/,"")+"K" : Math.round(v).toString();
+const rs = v => v==null ? "–" : "₹" + Math.round(v).toLocaleString("en-IN");
+const rsCr = v => v==null ? "–" : v >= 1e7 ? "₹" + (v/1e7).toFixed(2) + " Cr" : "₹" + (v/1e5).toFixed(1) + " L";
+const signed = (v, unit="", invertGood=false, digits=0) => {
+  if (v==null || isNaN(v)) return '<span class="muted">–</span>';
+  if (v===0) return '<span class="muted">0'+unit+'</span>';
+  const good = invertGood ? v < 0 : v > 0;
+  return `<span class="${good?'up':'down'}">${v>0?'▲ +':'▼ '}${Math.abs(v).toFixed(digits)}${unit}</span>`.replace('▼ ','▼ −');
+};
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+fetch("data.json?ts=" + Date.now()).then(r => r.json()).then(render).catch(e => {
+  document.getElementById("subtitle").textContent = "Could not load data.json: " + e;
+});
+
+function render(d){
+  const M = d.meta, P = d.products, top = P.filter(p => p.tier==="top10" && p.latest && p.latest.run_id);
+  document.getElementById("subtitle").innerHTML =
+    `Top 10 ${esc(M.category)} listings on ${esc(M.marketplace)} plus 3 reserves · keywords: ${M.keywords.map(k=>"“"+esc(k)+"”").join(", ")} · refreshed daily at 06:30 IST`;
+  document.getElementById("runs").innerHTML = '<span class="muted" style="font-size:12px;align-self:center">Snapshots:</span>' +
+    M.runs.map((r,i) => `<span class="run ${i===M.runs.length-1?'latest':''}" title="${esc(r.message)}">${esc(r.label)}</span>`).join("");
+  const la = M.last_attempt, ok = la && la.status !== "FAILED";
+  const st = document.getElementById("status");
+  st.className = "pill " + (ok ? "ok" : "bad");
+  st.textContent = ok ? "● Data current: " + M.last_success : "● Last refresh failed, showing " + M.last_success;
+  if (!ok) st.title = la.message;
+  document.getElementById("gen").textContent = "Page built " + M.generated_at_ist + " IST";
+
+  // KPIs
+  const lowSum = top.reduce((s,p)=>s+((p.latest.units_low||0)*(p.latest.price||0)),0);
+  const highSum = top.reduce((s,p)=>s+((p.latest.units_high||0)*(p.latest.price||0)),0);
+  const priced = top.filter(p=>p.latest.rs_per_100g_protein);
+  const best = priced.slice().sort((a,b)=>a.latest.rs_per_100g_protein-b.latest.rs_per_100g_protein)[0];
+  const perKg = top.map(p=>p.latest.price_per_kg).filter(Boolean).sort((a,b)=>a-b);
+  const med = perKg.length ? perKg[Math.floor(perKg.length/2)] : null;
+  const disc = top.map(p=>p.latest.discount_pct).filter(v=>v!=null);
+  const avgDisc = disc.length ? disc.reduce((a,b)=>a+b,0)/disc.length : null;
+  const kpis = [
+    ["Top-10 revenue / month (est.)", rsCr(M.total_revenue_mid), `range ${rsCr(lowSum)} – ${rsCr(highSum)}`],
+    ["Cheapest protein", best ? "₹"+best.latest.rs_per_100g_protein.toFixed(0)+" / 100 g" : "–", best ? esc(best.label) : ""],
+    ["Median price", med ? rs(med)+" / kg" : "–", "across the top 10"],
+    ["Average discount vs MRP", avgDisc!=null ? avgDisc.toFixed(0)+"%" : "–", disc.length ? `${disc.length} of ${top.length} listings show an MRP` : "MRP not captured in this snapshot"],
+  ];
+  document.getElementById("kpis").innerHTML = kpis.map(k=>`<div class="card kpi"><h3>${k[0]}</h3><div class="v">${k[1]}</div><div class="n">${k[2]}</div></div>`).join("");
+
+  // Alerts and so-what
+  document.getElementById("alertcount").textContent = `(${d.alerts.length})`;
+  const order = {critical:0, warning:1, info:2};
+  document.getElementById("alerts").innerHTML = d.alerts.length ? d.alerts.slice().sort((a,b)=>order[a.level]-order[b.level]).map(a =>
+    `<div class="alert"><span class="tag ${a.level}">${a.level==="critical"?"■":a.level==="warning"?"▲":"●"} ${esc(a.type)}</span><div><b>${esc(a.label)}</b><br><span class="muted">${esc(a.text)}</span></div></div>`).join("")
+    : '<p class="muted">No alerts in the latest snapshot.</p>';
+  const rules = M.alert_rules;
+  document.getElementById("alerts").insertAdjacentHTML("beforeend", `<p class="muted" style="font-size:12px;margin:10px 0 0">Rules: price move ≥${rules.price_move_pct}%, grocery BSR better by ≥${rules.bsr_improvement_pct}% (vs ${rules.bsr_lookback_days} days ago, or the last snapshot until a week of history exists), out of stock, Buy Box seller change, untracked protein oats selling at or above the top-10 entry bar.</p>`);
+  document.getElementById("sowhat").innerHTML = d.sowhat.map(s=>`<li>${esc(s).replace(/^([^:]+):/,"<b>$1:</b>")}</li>`).join("");
+
+  charts(d, top);
+  tables(d, top);
+  how(d);
+  const repo = location.hostname.endsWith("github.io") ? `https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}` : null;
+  document.getElementById("foot").innerHTML = `Source: Amazon.in public listings via Apify (alfalfa/amazon-product-scraper). Estimates are modelled, not Amazon data.` +
+    (repo ? ` · <a href="${repo}">Code and full history</a> · <a href="${repo}/actions">Run log</a>` : "");
+}
+
+function charts(d, top){
+  const text2 = css("--text-2"), grid = css("--grid"), accent = css("--accent"), muted = css("--text-3"), surface = css("--surface");
+  Chart.defaults.color = text2; Chart.defaults.font.family = getComputedStyle(document.body).fontFamily; Chart.defaults.font.size = 11;
+  const all = d.products.filter(p=>p.latest && p.latest.price_per_kg && p.protein_g_per_100g);
+  const maxRev = Math.max(...top.map(p=>p.latest.revenue_mid||0), 1);
+  const labelPlugin = {id:"lbl", afterDatasetsDraw(c){
+    const ctx = c.ctx; ctx.save(); ctx.font = "11px " + Chart.defaults.font.family; ctx.fillStyle = text2;
+    const boxes = [];
+    const items = [];
+    c.data.datasets.forEach((ds,i)=> c.getDatasetMeta(i).data.forEach((pt,j)=>{ const raw = ds.data[j]; if (raw.short) items.push({pt, raw}); }));
+    items.sort((a,b)=>b.raw.r-a.raw.r);
+    items.forEach(({pt, raw}) => {
+      const w = ctx.measureText(raw.short).width, r = pt.options.radius||5;
+      const tries = [[r+3, 4], [-(r+3)-w, 4], [-w/2, -(r+5)], [-w/2, r+13]];
+      for (const [dx,dy] of tries){
+        const x = pt.x+dx, y = pt.y+dy, b = {x, y:y-10, w, h:12};
+        if (x < c.chartArea.left || x+w > c.chartArea.right+40) continue;
+        if (boxes.some(o => b.x < o.x+o.w && b.x+b.w > o.x && b.y < o.y+o.h && b.y+b.h > o.y)) continue;
+        boxes.push(b); ctx.fillText(raw.short, x, y); break;
+      }
+    });
+    ctx.restore();
+  }};
+  new Chart(document.getElementById("scatter"), {
+    type:"bubble",
+    data:{datasets:[
+      {label:"Top 10", data: all.filter(p=>p.tier==="top10").map(p=>({x:p.latest.price_per_kg, y:p.protein_g_per_100g, r:5+12*Math.sqrt((p.latest.revenue_mid||0)/maxRev), p, short:p.short})),
+       backgroundColor: accent+"b3", borderColor: surface, borderWidth:2},
+      {label:"Reserve", data: all.filter(p=>p.tier!=="top10").map(p=>({x:p.latest.price_per_kg, y:p.protein_g_per_100g, r:5, p, short:""})),
+       backgroundColor: muted+"99", borderColor: surface, borderWidth:2},
+    ]},
+    options:{maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label: c => {const p=c.raw.p,L=p.latest; return [p.label, `${rs(L.price)} for ${p.pack_g} g · ${rs(L.price_per_kg)}/kg`, `${p.protein_g_per_100g} g protein/100 g · ₹${L.rs_per_100g_protein}/100 g protein`];}}}},
+      scales:{x:{title:{display:true,text:"Price per kg (Rs)"}, grid:{color:grid}}, y:{title:{display:true,text:"Protein, g per 100 g"}, grid:{color:grid}, suggestedMin:23, suggestedMax:29}}},
+    plugins:[labelPlugin]
+  });
+  const ranked = top.slice().sort((a,b)=>(b.latest.revenue_share_pct||0)-(a.latest.revenue_share_pct||0));
+  new Chart(document.getElementById("share"), {
+    type:"bar",
+    data:{labels: ranked.map(p=>p.short), datasets:[{data: ranked.map(p=>p.latest.revenue_share_pct||0), backgroundColor: accent, borderRadius:4, barThickness:14}]},
+    options:{indexAxis:"y", maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>{const L=ranked[c.dataIndex].latest; return [`${c.raw}% of top-10 revenue`, `~${rsCr(L.revenue_mid)}/month`, `units ${fmtN(L.units_low)}–${fmtN(L.units_high)}/month`];}}}},
+      scales:{x:{grid:{color:grid}, ticks:{callback:v=>v+"%"}}, y:{grid:{display:false}, ticks:{autoSkip:false}}}}
+  });
+  // trend
+  const pick = document.getElementById("pick");
+  pick.innerHTML = d.products.filter(p=>p.series.length).map(p=>`<option value="${p.asin}">${esc(p.label)}${p.tier!=="top10"?" (reserve)":""}</option>`).join("");
+  const labelOf = id => (d.meta.runs.find(r=>r.run_id===id)||{label:id}).label;
+  const line = (el, key, reverse) => new Chart(document.getElementById(el), {
+    type:"line", data:{labels:[], datasets:[{data:[], borderColor:accent, backgroundColor:accent, borderWidth:2, pointRadius:4, pointHoverRadius:6, spanGaps:true}]},
+    options:{maintainAspectRatio:false, interaction:{mode:"index", intersect:false}, plugins:{legend:{display:false}},
+      scales:{x:{grid:{display:false}, ticks:{maxRotation:0}}, y:{reverse, grid:{color:grid}, grace:"10%", ticks:{maxTicksLimit:4, callback:v=>key==="price"?"₹"+v:"#"+v}}}}
+  });
+  const cp = line("tPrice","price",false), cb = line("tBsr","bsr_grocery",true);
+  const upd = () => { const p = d.products.find(x=>x.asin===pick.value);
+    [cp,cb].forEach((c,i)=>{ c.data.labels = p.series.map(s=>labelOf(s.run_id)); c.data.datasets[0].data = p.series.map(s=>s[i?"bsr_grocery":"price"]); c.update(); }); };
+  pick.onchange = upd; upd();
+}
+
+function tables(d, top){
+  const prods = d.products.filter(p=>p.latest && p.latest.run_id).sort((a,b)=> (a.tier===b.tier?0:a.tier==="top10"?-1:1) || (b.latest.revenue_mid||0)-(a.latest.revenue_mid||0));
+  const name = p => `<a href="${p.url}" target="_blank" rel="noopener">${esc(p.label)}</a>${p.tier!=="top10"?'<span class="chip">reserve</span>':""}`;
+  const L = p => p.latest;
+  const views = {
+    "Price": {cols:["Product","Price","MRP","Discount","Coupon","Pack","Rs/kg","Protein g/100g","Rs per 100 g protein","Price vs last"],
+      row:p=>[name(p), rs(L(p).price), rs(L(p).mrp), L(p).discount_pct!=null?L(p).discount_pct.toFixed(0)+"%":"–", esc(L(p).coupon)||"–", p.pack_g+" g", rs(L(p).price_per_kg), p.protein_g_per_100g ?? "–", L(p).rs_per_100g_protein!=null?"₹"+L(p).rs_per_100g_protein.toFixed(0):"–", signed(L(p).price_change_pct,"%",true)],
+      so: soPrice},
+    "Demand": {cols:["Product","Grocery BSR","BSR vs last","Category rank","Bought / month (badge)","Est. units / month","Est. revenue / month","Share of top 10"],
+      row:p=>[name(p), L(p).bsr_grocery?"#"+L(p).bsr_grocery.toLocaleString("en-IN"):"–", signed(L(p).bsr_change,"",true), L(p).bsr_leaf?`#${L(p).bsr_leaf} <span class="muted">${esc(L(p).bsr_leaf_category)}</span>`:"–", esc(L(p).badge)||"–", L(p).units_low?`${fmtN(L(p).units_low)}–${fmtN(L(p).units_high)}`:"–", rsCr(L(p).revenue_mid), L(p).revenue_share_pct!=null?L(p).revenue_share_pct+"%":"–"],
+      so: soDemand},
+    "Trust & visibility": {cols:["Product","Rating","Reviews","New reviews / day","Search: “protein oats”","Search: “high protein oats”","Best Seller","Amazon's Choice"],
+      row:p=>[name(p), L(p).stars??"–", L(p).reviews?L(p).reviews.toLocaleString("en-IN"):"–", L(p).review_velocity_per_day!=null?L(p).review_velocity_per_day:"–", L(p).search_pos["protein oats"]?"#"+L(p).search_pos["protein oats"]:"–", L(p).search_pos["high protein oats"]?"#"+L(p).search_pos["high protein oats"]:"–", L(p).best_seller?"✓":"", L(p).amazons_choice?"✓":""],
+      so: soTrust},
+    "Ops": {cols:["Product","In stock","Buy Box seller","Seller vs last"],
+      row:p=>[name(p), L(p).in_stock===false?'<span class="down">■ Out of stock</span>':L(p).in_stock?'<span class="up">● In stock</span>':"–", `<span class="l">${esc(L(p).seller)||"–"}</span>`, p.prev&&p.prev.seller&&L(p).seller&&p.prev.seller!==L(p).seller?'<span class="down">▲ changed</span>':'<span class="muted">same</span>'],
+      so: soOps},
+    "Watchlist": {cols:["Untracked protein oats in search","Price","Rating","Reviews","Bought / month","Best position","Status"], watch:true, so: soWatch},
+  };
+  const tabs = document.getElementById("tabs");
+  tabs.innerHTML = Object.keys(views).map((k,i)=>`<button class="tab ${i?"":"on"}" data-k="${k}">${k}</button>`).join("");
+  const show = k => {
+    [...tabs.children].forEach(b=>b.classList.toggle("on", b.dataset.k===k));
+    const v = views[k];
+    let body;
+    if (v.watch) body = d.watchlist.map(w=>[`<a href="https://www.${d.meta.marketplace}/dp/${w.asin}" target="_blank" rel="noopener">${esc(w.title.slice(0,70))}…</a>`, rs(w.price), w.stars??"–", w.reviews?Number(w.reviews).toLocaleString("en-IN"):"–", esc(w.badge)||"–", (()=>{const v=Object.values(w.positions).filter(Boolean); return v.length?"#"+Math.min(...v):"–";})(), w.challenger?'<span class="tag warning">▲ Challenger</span>':'<span class="muted">watch</span>']);
+    else body = prods.map(v.row);
+    document.getElementById("table").innerHTML = `<table><thead><tr>${v.cols.map((c,i)=>`<th class="${i===0?"l":""}">${c}</th>`).join("")}</tr></thead><tbody>${
+      body.map((r,i)=>`<tr class="${!v.watch&&prods[i].tier!=="top10"?"reserve":""}">${r.map((c,j)=>`<td class="${j===0?"l":""}">${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+    document.getElementById("tableSo").innerHTML = "<b>So what:</b> " + v.so(d, top);
+  };
+  tabs.onclick = e => { if (e.target.dataset.k) show(e.target.dataset.k); };
+  show("Price");
+}
+
+function soPrice(d, top){
+  const p = top.filter(x=>x.latest.rs_per_100g_protein).sort((a,b)=>a.latest.rs_per_100g_protein-b.latest.rs_per_100g_protein);
+  if (!p.length) return "Not enough price data yet.";
+  const mid = p[Math.floor(p.length/2)].latest.rs_per_100g_protein;
+  const lead = top.slice().sort((a,b)=>(b.latest.revenue_mid||0)-(a.latest.revenue_mid||0)).slice(0,2).filter(x=>x.latest.rs_per_100g_protein);
+  const leadTxt = lead.map(x=>`${esc(x.short)} at ₹${x.latest.rs_per_100g_protein.toFixed(0)}`).join(" and ");
+  return `Protein costs between ₹${p[0].latest.rs_per_100g_protein.toFixed(0)} and ₹${p[p.length-1].latest.rs_per_100g_protein.toFixed(0)} per 100 g across the top 10 (median ₹${mid.toFixed(0)}). The volume leaders sit at or below the median (${leadTxt}), so value wins volume here: a new SKU priced above about ₹${mid.toFixed(0)} per 100 g of protein needs a clear reason to pay more (higher protein, cleaner label, a new format such as savoury).`;
+}
+function soDemand(d, top){
+  const r = top.slice().sort((a,b)=>(b.latest.revenue_mid||0)-(a.latest.revenue_mid||0));
+  return `${esc(r[0].label)} alone is about ${r[0].latest.revenue_share_pct}% of estimated top-10 revenue. Below the top two, each listing sells roughly ${fmtN(r[r.length-1].latest.units_mid)}–${fmtN(r[2].latest.units_mid)} units a month, a realistic first-year target band for a new entrant. Unit ranges are wide on purpose: BSR-to-sales models disagree by 2–3×.`;
+}
+function soTrust(d, top){
+  const lowRev = top.filter(p=>(p.latest.reviews||0) < 500);
+  return `Review counts split the field: established listings sit on thousands of reviews, while ${lowRev.length} of the top 10 rank with under 500. Newer products can break in through search position and badges, not only reviews. Watch new reviews per day as the early read on momentum.`;
+}
+function soOps(d, top){
+  const oos = d.products.filter(p=>p.latest.in_stock===false);
+  const first = top.filter(p=>/amazon|cloudtail|appario|retail/i.test(p.latest.seller||"")).length;
+  return `${oos.length ? oos.map(p=>esc(p.label)).join(", ")+" out of stock: a short window to win searchers." : "Everything tracked is in stock."} ${first} of ${top.length} top-10 listings are sold by Amazon's own retail arm; the rest are brand-run (D2C sellers), which usually means tighter control of price and coupons.`;
+}
+function soWatch(d){
+  const c = d.watchlist.filter(w=>w.challenger);
+  return c.length ? `${c.length} untracked listing(s) already sell at or above the top-10 entry bar (${fmtN(d.meta.entry_bar_badge)}+ a month). Review them for a swap into the top 10 at the next freeze.` :
+    `No untracked protein oats listing sells at or above the top-10 entry bar (${fmtN(d.meta.entry_bar_badge)}+ a month). The frozen top 10 still holds.`;
+}
+
+function how(d){
+  const c = d.meta.curve;
+  document.getElementById("how").innerHTML = `
+  <h4>1. Goal</h4><p>Give the NPD team one daily view of where the top 10 protein oats on Amazon India sit on price, value (₹ per 100 g of protein), demand, trust, visibility and availability, so a new launch can be positioned against real competitor numbers.</p>
+  <h4>2. Inputs</h4><ul>
+   <li><b>Product pages</b> for the 10 frozen ASINs plus 3 reserves: price, MRP, BSR, “bought in past month” badge, rating, reviews, stock, Buy Box seller.</li>
+   <li><b>Organic search results</b> (top ${30} for each keyword, sponsored slots dropped): search position, coupons, new entrants.</li>
+   <li><b>Product facts</b> kept by a person in <code>config/products.json</code>: protein per 100 g and pack size (from the title or pack). This is the human-in-the-loop step.</li></ul>
+  <h4>3. Process</h4><ul>
+   <li>Every day at 06:30 IST a scheduled GitHub Actions job calls the Apify Amazon scraper, appends the snapshot to <code>data/history_*.csv</code> (one row per product per run, timestamped), recalculates the metrics and republishes this page. It costs about $0.03 per run.</li>
+   <li>Why GitHub only: the code, history and page live in one place, with no server to maintain. If a run fails, the page keeps the last good data and the status badge turns red.</li></ul>
+  <h4>4. How the top 10 was chosen</h4><p>Both keywords were searched and plain oats (e.g. Quaker, Saffola Classic) and muesli were dropped. Pack sizes of the same product were merged. Products were ranked on the “bought in past month” badge, then grocery BSR, then reviews and rating, with at most 2 slots per brand so the view covers more competitors. 3 reserves are tracked to allow a swap. The freeze is reviewed by a person; the watchlist flags challengers.</p>
+  <h4>5. Metrics</h4><ul>
+   <li><b>₹ per 100 g protein</b> = price ÷ (pack g × protein per 100 g ÷ 100) × 100. This is the key value metric for positioning a new SKU.</li>
+   <li><b>Estimated units / month</b> = a × BSR<sup>−b</sup>, fitted on ${c.n} listings where both grocery BSR and the badge are visible (b = ${c.b}, R² = ${c.r2 ?? "n/a"}), then lifted so the estimate sits above Amazon's badge floor. Shown as a range (×${0.6}–×${1.6}) because commercial tools disagree by 2–3×. Revenue = units × current price.</li>
+   <li><b>Alerts</b>: price move ≥10%, BSR improvement ≥30% week on week, out of stock, Buy Box seller change, untracked protein oats selling at or above the top-10 entry bar.</li></ul>
+  <h4>6. Limits</h4><ul>
+   <li>Units and revenue are estimates; the badge is a floor that Amazon rounds.</li>
+   <li>Protein per 100 g is as claimed on the listing; MuscleBlaze states it per serving and needs a pack check.</li>
+   <li>The day-0 snapshot (19–20 Dec) has no MRP, so discount starts from the first live run.</li></ul>
+  <h4>7. Reuse for another keyword</h4><p>Fork the repo, add your own <code>APIFY_TOKEN</code> secret, edit <code>config/products.json</code> (keywords, ASINs, protein, pack size) and turn on GitHub Pages. Nothing else changes.</p>`;
+}
+</script>
+</body>
+</html>

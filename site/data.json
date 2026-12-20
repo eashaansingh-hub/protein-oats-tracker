@@ -1,0 +1,1253 @@
+{
+ "meta": {
+  "generated_at_ist": "2026-12-20 23:12",
+  "category": "Protein Oats",
+  "marketplace": "amazon.in",
+  "keywords": [
+   "protein oats",
+   "high protein oats"
+  ],
+  "runs": [
+   {
+    "run_id": "2026-12-20T00:00",
+    "label": "Day 0 (19-20 Dec)",
+    "type": "day0",
+    "status": "SUCCEEDED",
+    "message": "Day-0 baseline snapshot (19-20 Dec 2026, Task 1)"
+   }
+  ],
+  "last_success": "Day 0 (19-20 Dec)",
+  "last_attempt": {
+   "run_id": "2026-12-20T00:00",
+   "status": "SUCCEEDED",
+   "message": "Day-0 baseline snapshot (19-20 Dec 2026, Task 1)",
+   "type": "day0"
+  },
+  "curve": {
+   "a": 4454271.6338,
+   "b": 1.0275,
+   "n": 48,
+   "r2": 0.7,
+   "fallback": false
+  },
+  "entry_bar_badge": 1000,
+  "total_revenue_mid": 49976903,
+  "alert_rules": {
+   "price_move_pct": 10,
+   "bsr_improvement_pct": 30,
+   "bsr_lookback_days": 7
+  }
+ },
+ "products": [
+  {
+   "asin": "B0CWH4NT7V",
+   "tier": "top10",
+   "brand": "Pintola",
+   "label": "Pintola 26g Dark Chocolate",
+   "short": "Pintola Dark Choc",
+   "flavour": "Dark Chocolate",
+   "protein_g_per_100g": 26,
+   "pack_g": 1000,
+   "protein_source": "title + bullets (per 100g)",
+   "url": "https://www.amazon.in/dp/B0CWH4NT7V",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 485.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 485,
+    "rs_per_100g_protein": 186.5,
+    "bsr_grocery": 92,
+    "bsr_leaf": null,
+    "bsr_leaf_category": "",
+    "badge": "50K+",
+    "badge_floor": 50000,
+    "units_low": 50000,
+    "units_mid": 55000,
+    "units_high": 88000,
+    "units_basis": "BSR curve",
+    "revenue_mid": 26675000,
+    "stars": 4.3,
+    "reviews": 8345,
+    "search_pos": {
+     "protein oats": 1
+    },
+    "best_pos": 1,
+    "best_seller": true,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "",
+    "revenue_share_pct": 53.4
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 485.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 485,
+     "rs_per_100g_protein": 186.5,
+     "bsr_grocery": 92,
+     "bsr_leaf": null,
+     "bsr_leaf_category": "",
+     "badge": "50K+",
+     "badge_floor": 50000,
+     "units_low": 50000,
+     "units_mid": 55000,
+     "units_high": 88000,
+     "units_basis": "BSR curve",
+     "revenue_mid": 26675000,
+     "stars": 4.3,
+     "reviews": 8345,
+     "search_pos": {
+      "protein oats": 1
+     },
+     "best_pos": 1,
+     "best_seller": true,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0FPLDFK2W",
+   "tier": "top10",
+   "brand": "Yogabar",
+   "label": "Yogabar 26% Dark Chocolate",
+   "short": "Yogabar Dark Choc",
+   "flavour": "Dark Chocolate",
+   "protein_g_per_100g": 26,
+   "pack_g": 1000,
+   "protein_source": "title (26%)",
+   "url": "https://www.amazon.in/dp/B0FPLDFK2W",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 359.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 359,
+    "rs_per_100g_protein": 138.1,
+    "bsr_grocery": 132,
+    "bsr_leaf": 2,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "20K+",
+    "badge_floor": 20000,
+    "units_low": 20000,
+    "units_mid": 29499,
+    "units_high": 47198,
+    "units_basis": "BSR curve",
+    "revenue_mid": 10590141,
+    "stars": 4.2,
+    "reviews": 3550,
+    "search_pos": {
+     "protein oats": 2
+    },
+    "best_pos": 2,
+    "best_seller": false,
+    "amazons_choice": true,
+    "in_stock": true,
+    "seller": "",
+    "revenue_share_pct": 21.2
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 359.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 359,
+     "rs_per_100g_protein": 138.1,
+     "bsr_grocery": 132,
+     "bsr_leaf": 2,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "20K+",
+     "badge_floor": 20000,
+     "units_low": 20000,
+     "units_mid": 29499,
+     "units_high": 47198,
+     "units_basis": "BSR curve",
+     "revenue_mid": 10590141,
+     "stars": 4.2,
+     "reviews": 3550,
+     "search_pos": {
+      "protein oats": 2
+     },
+     "best_pos": 2,
+     "best_seller": false,
+     "amazons_choice": true,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0BL3MTSSB",
+   "tier": "top10",
+   "brand": "Alpino",
+   "label": "Alpino 25% Chocolate",
+   "short": "Alpino 25% Choc",
+   "flavour": "Chocolate",
+   "protein_g_per_100g": 25,
+   "pack_g": 1000,
+   "protein_source": "title (25%)",
+   "url": "https://www.amazon.in/dp/B0BL3MTSSB",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 475.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 475,
+    "rs_per_100g_protein": 190.0,
+    "bsr_grocery": null,
+    "bsr_leaf": 8,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "5K+",
+    "badge_floor": 5000,
+    "units_low": 5000,
+    "units_mid": 7000,
+    "units_high": 10000,
+    "units_basis": "badge only",
+    "revenue_mid": 3325000,
+    "stars": 4.2,
+    "reviews": 7117,
+    "search_pos": {
+     "protein oats": 5
+    },
+    "best_pos": 5,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "",
+    "revenue_share_pct": 6.7
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 475.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 475,
+     "rs_per_100g_protein": 190.0,
+     "bsr_grocery": null,
+     "bsr_leaf": 8,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "5K+",
+     "badge_floor": 5000,
+     "units_low": 5000,
+     "units_mid": 7000,
+     "units_high": 10000,
+     "units_basis": "badge only",
+     "revenue_mid": 3325000,
+     "stars": 4.2,
+     "reviews": 7117,
+     "search_pos": {
+      "protein oats": 5
+     },
+     "best_pos": 5,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0GGHLBJL3",
+   "tier": "top10",
+   "brand": "Saffola",
+   "label": "Saffola 25g High Protein",
+   "short": "Saffola 25g",
+   "flavour": "Almond, Raisin & Seeds",
+   "protein_g_per_100g": 25,
+   "pack_g": 1000,
+   "protein_source": "title (25g)",
+   "url": "https://www.amazon.in/dp/B0GGHLBJL3",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 499.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 499,
+    "rs_per_100g_protein": 199.6,
+    "bsr_grocery": null,
+    "bsr_leaf": null,
+    "bsr_leaf_category": "",
+    "badge": "4K+",
+    "badge_floor": 4000,
+    "units_low": 4000,
+    "units_mid": 5600,
+    "units_high": 8000,
+    "units_basis": "badge only",
+    "revenue_mid": 2794400,
+    "stars": 4.1,
+    "reviews": 464,
+    "search_pos": {
+     "protein oats": 4
+    },
+    "best_pos": 4,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "",
+    "revenue_share_pct": 5.6
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 499.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 499,
+     "rs_per_100g_protein": 199.6,
+     "bsr_grocery": null,
+     "bsr_leaf": null,
+     "bsr_leaf_category": "",
+     "badge": "4K+",
+     "badge_floor": 4000,
+     "units_low": 4000,
+     "units_mid": 5600,
+     "units_high": 8000,
+     "units_basis": "badge only",
+     "revenue_mid": 2794400,
+     "stars": 4.1,
+     "reviews": 464,
+     "search_pos": {
+      "protein oats": 4
+     },
+     "best_pos": 4,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0CZ44ZMK1",
+   "tier": "top10",
+   "brand": "Doctor's Choice",
+   "label": "Doctor's Choice 28g Dark Choco Berry",
+   "short": "Doctor's Choice",
+   "flavour": "Dark Choco Berry",
+   "protein_g_per_100g": 28,
+   "pack_g": 750,
+   "protein_source": "title (28g)",
+   "url": "https://www.amazon.in/dp/B0CZ44ZMK1",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 589.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 785,
+    "rs_per_100g_protein": 280.5,
+    "bsr_grocery": 1094,
+    "bsr_leaf": 9,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "3K+",
+    "badge_floor": 3000,
+    "units_low": 3000,
+    "units_mid": 3358,
+    "units_high": 5373,
+    "units_basis": "BSR curve",
+    "revenue_mid": 1977862,
+    "stars": 4.1,
+    "reviews": 3919,
+    "search_pos": {
+     "protein oats": 6
+    },
+    "best_pos": 6,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "",
+    "revenue_share_pct": 4.0
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 589.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 785,
+     "rs_per_100g_protein": 280.5,
+     "bsr_grocery": 1094,
+     "bsr_leaf": 9,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "3K+",
+     "badge_floor": 3000,
+     "units_low": 3000,
+     "units_mid": 3358,
+     "units_high": 5373,
+     "units_basis": "BSR curve",
+     "revenue_mid": 1977862,
+     "stars": 4.1,
+     "reviews": 3919,
+     "search_pos": {
+      "protein oats": 6
+     },
+     "best_pos": 6,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0FPLDFD5R",
+   "tier": "top10",
+   "brand": "Yogabar",
+   "label": "Yogabar 26% Fruits, Nuts & Seeds",
+   "short": "Yogabar Fruit & Nut",
+   "flavour": "Fruits, Nuts & Seeds",
+   "protein_g_per_100g": 26,
+   "pack_g": 1000,
+   "protein_source": "title (26%)",
+   "url": "https://www.amazon.in/dp/B0FPLDFD5R",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 321.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 321,
+    "rs_per_100g_protein": 123.5,
+    "bsr_grocery": 1522,
+    "bsr_leaf": 16,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "3K+",
+    "badge_floor": 3000,
+    "units_low": 3000,
+    "units_mid": 3300,
+    "units_high": 5280,
+    "units_basis": "BSR curve",
+    "revenue_mid": 1059300,
+    "stars": 4.1,
+    "reviews": 781,
+    "search_pos": {
+     "protein oats": 7
+    },
+    "best_pos": 7,
+    "best_seller": false,
+    "amazons_choice": true,
+    "in_stock": true,
+    "seller": "",
+    "revenue_share_pct": 2.1
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 321.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 321,
+     "rs_per_100g_protein": 123.5,
+     "bsr_grocery": 1522,
+     "bsr_leaf": 16,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "3K+",
+     "badge_floor": 3000,
+     "units_low": 3000,
+     "units_mid": 3300,
+     "units_high": 5280,
+     "units_basis": "BSR curve",
+     "revenue_mid": 1059300,
+     "stars": 4.1,
+     "reviews": 781,
+     "search_pos": {
+      "protein oats": 7
+     },
+     "best_pos": 7,
+     "best_seller": false,
+     "amazons_choice": true,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0FDKL45FN",
+   "tier": "top10",
+   "brand": "Alpino",
+   "label": "Alpino 27% Dark Chocolate",
+   "short": "Alpino 27% Dark Choc",
+   "flavour": "Dark Chocolate",
+   "protein_g_per_100g": 27,
+   "pack_g": 1000,
+   "protein_source": "title (27%)",
+   "url": "https://www.amazon.in/dp/B0FDKL45FN",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 520.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 520,
+    "rs_per_100g_protein": 192.6,
+    "bsr_grocery": 1459,
+    "bsr_leaf": 12,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "3K+",
+    "badge_floor": 3000,
+    "units_low": 3000,
+    "units_mid": 3300,
+    "units_high": 5280,
+    "units_basis": "BSR curve",
+    "revenue_mid": 1716000,
+    "stars": 4.2,
+    "reviews": 558,
+    "search_pos": {
+     "protein oats": 13
+    },
+    "best_pos": 13,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "",
+    "revenue_share_pct": 3.4
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 520.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 520,
+     "rs_per_100g_protein": 192.6,
+     "bsr_grocery": 1459,
+     "bsr_leaf": 12,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "3K+",
+     "badge_floor": 3000,
+     "units_low": 3000,
+     "units_mid": 3300,
+     "units_high": 5280,
+     "units_basis": "BSR curve",
+     "revenue_mid": 1716000,
+     "stars": 4.2,
+     "reviews": 558,
+     "search_pos": {
+      "protein oats": 13
+     },
+     "best_pos": 13,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0GWCX9YTL",
+   "tier": "top10",
+   "brand": "MuscleBlaze",
+   "label": "MuscleBlaze Cocoa Rich Chocolate",
+   "short": "MuscleBlaze Cocoa",
+   "flavour": "Cocoa Rich Chocolate",
+   "protein_g_per_100g": 26,
+   "pack_g": 1000,
+   "protein_source": "bullets say 26g 'per serving'; per-100g to verify on pack",
+   "url": "https://www.amazon.in/dp/B0GWCX9YTL",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 619.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 619,
+    "rs_per_100g_protein": 238.1,
+    "bsr_grocery": null,
+    "bsr_leaf": null,
+    "bsr_leaf_category": "",
+    "badge": "1K+",
+    "badge_floor": 1000,
+    "units_low": 1000,
+    "units_mid": 1400,
+    "units_high": 2000,
+    "units_basis": "badge only",
+    "revenue_mid": 866600,
+    "stars": 4.2,
+    "reviews": 231,
+    "search_pos": {
+     "protein oats": 10
+    },
+    "best_pos": 10,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "",
+    "revenue_share_pct": 1.7
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 619.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 619,
+     "rs_per_100g_protein": 238.1,
+     "bsr_grocery": null,
+     "bsr_leaf": null,
+     "bsr_leaf_category": "",
+     "badge": "1K+",
+     "badge_floor": 1000,
+     "units_low": 1000,
+     "units_mid": 1400,
+     "units_high": 2000,
+     "units_basis": "badge only",
+     "revenue_mid": 866600,
+     "stars": 4.2,
+     "reviews": 231,
+     "search_pos": {
+      "protein oats": 10
+     },
+     "best_pos": 10,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0G5YYJDBT",
+   "tier": "top10",
+   "brand": "Pintola",
+   "label": "Pintola 26g Masala Oats",
+   "short": "Pintola Masala",
+   "flavour": "Magic Masala (savoury)",
+   "protein_g_per_100g": 26,
+   "pack_g": 750,
+   "protein_source": "title (26g)",
+   "url": "https://www.amazon.in/dp/B0G5YYJDBT",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 380.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 507,
+    "rs_per_100g_protein": 194.9,
+    "bsr_grocery": 3200,
+    "bsr_leaf": 27,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "1K+",
+    "badge_floor": 1000,
+    "units_low": 1000,
+    "units_mid": 1115,
+    "units_high": 1783,
+    "units_basis": "BSR curve",
+    "revenue_mid": 423700,
+    "stars": 4.2,
+    "reviews": 564,
+    "search_pos": {
+     "high protein oats": 22
+    },
+    "best_pos": 22,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "",
+    "revenue_share_pct": 0.8
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 380.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 507,
+     "rs_per_100g_protein": 194.9,
+     "bsr_grocery": 3200,
+     "bsr_leaf": 27,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "1K+",
+     "badge_floor": 1000,
+     "units_low": 1000,
+     "units_mid": 1115,
+     "units_high": 1783,
+     "units_basis": "BSR curve",
+     "revenue_mid": 423700,
+     "stars": 4.2,
+     "reviews": 564,
+     "search_pos": {
+      "high protein oats": 22
+     },
+     "best_pos": 22,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0GF9GQVL5",
+   "tier": "top10",
+   "brand": "PRO.FITNESS",
+   "label": "PRO.FITNESS 27g Dark Chocolate",
+   "short": "PRO.FITNESS 27g",
+   "flavour": "Dark Chocolate",
+   "protein_g_per_100g": 27,
+   "pack_g": 900,
+   "protein_source": "title (27g)",
+   "url": "https://www.amazon.in/dp/B0GF9GQVL5",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 499.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 554,
+    "rs_per_100g_protein": 205.3,
+    "bsr_grocery": 3562,
+    "bsr_leaf": null,
+    "bsr_leaf_category": "",
+    "badge": "1K+",
+    "badge_floor": 1000,
+    "units_low": 1000,
+    "units_mid": 1100,
+    "units_high": 1760,
+    "units_basis": "BSR curve",
+    "revenue_mid": 548900,
+    "stars": 4.3,
+    "reviews": 113,
+    "search_pos": {
+     "protein oats": 14
+    },
+    "best_pos": 14,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "",
+    "revenue_share_pct": 1.1
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 499.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 554,
+     "rs_per_100g_protein": 205.3,
+     "bsr_grocery": 3562,
+     "bsr_leaf": null,
+     "bsr_leaf_category": "",
+     "badge": "1K+",
+     "badge_floor": 1000,
+     "units_low": 1000,
+     "units_mid": 1100,
+     "units_high": 1760,
+     "units_basis": "BSR curve",
+     "revenue_mid": 548900,
+     "stars": 4.3,
+     "reviews": 113,
+     "search_pos": {
+      "protein oats": 14
+     },
+     "best_pos": 14,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0HDVHXDGB",
+   "tier": "reserve",
+   "brand": "True Elements",
+   "label": "True Elements 28g Dark Chocolate",
+   "short": "True Elements 28g",
+   "flavour": "Dark Chocolate",
+   "protein_g_per_100g": 28,
+   "pack_g": 1000,
+   "protein_source": "title (28g)",
+   "url": "https://www.amazon.in/dp/B0HDVHXDGB",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 599.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 599,
+    "rs_per_100g_protein": 213.9,
+    "bsr_grocery": 4052,
+    "bsr_leaf": null,
+    "bsr_leaf_category": "",
+    "badge": "1K+",
+    "badge_floor": 1000,
+    "units_low": 1000,
+    "units_mid": 1100,
+    "units_high": 1760,
+    "units_basis": "BSR curve",
+    "revenue_mid": 658900,
+    "stars": 4.2,
+    "reviews": 99,
+    "search_pos": {
+     "high protein oats": 21
+    },
+    "best_pos": 21,
+    "best_seller": false,
+    "amazons_choice": true,
+    "in_stock": true,
+    "seller": ""
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 599.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 599,
+     "rs_per_100g_protein": 213.9,
+     "bsr_grocery": 4052,
+     "bsr_leaf": null,
+     "bsr_leaf_category": "",
+     "badge": "1K+",
+     "badge_floor": 1000,
+     "units_low": 1000,
+     "units_mid": 1100,
+     "units_high": 1760,
+     "units_basis": "BSR curve",
+     "revenue_mid": 658900,
+     "stars": 4.2,
+     "reviews": 99,
+     "search_pos": {
+      "high protein oats": 21
+     },
+     "best_pos": 21,
+     "best_seller": false,
+     "amazons_choice": true,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0CGDW2SFS",
+   "tier": "reserve",
+   "brand": "MuscleBlaze",
+   "label": "MuscleBlaze Fit Unflavoured",
+   "short": "MuscleBlaze Fit",
+   "flavour": "Unflavoured",
+   "protein_g_per_100g": null,
+   "pack_g": 1000,
+   "protein_source": "not stated in title; verify on pack",
+   "url": "https://www.amazon.in/dp/B0CGDW2SFS",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": 466.0,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": 466,
+    "rs_per_100g_protein": null,
+    "bsr_grocery": 2279,
+    "bsr_leaf": 20,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "900+",
+    "badge_floor": 900,
+    "units_low": 948,
+    "units_mid": 1580,
+    "units_high": 2527,
+    "units_basis": "BSR curve",
+    "revenue_mid": 736280,
+    "stars": 4.1,
+    "reviews": 429,
+    "search_pos": {
+     "protein oats": 17
+    },
+    "best_pos": 17,
+    "best_seller": false,
+    "amazons_choice": true,
+    "in_stock": true,
+    "seller": ""
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": 466.0,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": 466,
+     "rs_per_100g_protein": null,
+     "bsr_grocery": 2279,
+     "bsr_leaf": 20,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "900+",
+     "badge_floor": 900,
+     "units_low": 948,
+     "units_mid": 1580,
+     "units_high": 2527,
+     "units_basis": "BSR curve",
+     "revenue_mid": 736280,
+     "stars": 4.1,
+     "reviews": 429,
+     "search_pos": {
+      "protein oats": 17
+     },
+     "best_pos": 17,
+     "best_seller": false,
+     "amazons_choice": true,
+     "in_stock": true,
+     "seller": ""
+    }
+   ]
+  },
+  {
+   "asin": "B0FPLHX4LB",
+   "tier": "reserve",
+   "brand": "Yogabar",
+   "label": "Yogabar 26% Kesar Pista Kulfi",
+   "short": "Yogabar Kesar Pista",
+   "flavour": "Kesar Pista Kulfi",
+   "protein_g_per_100g": 26,
+   "pack_g": 1000,
+   "protein_source": "title (26%)",
+   "url": "https://www.amazon.in/dp/B0FPLHX4LB",
+   "latest": {
+    "run_id": "2026-12-20T00:00",
+    "price": null,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": null,
+    "rs_per_100g_protein": null,
+    "bsr_grocery": 3888,
+    "bsr_leaf": 31,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "2K+",
+    "badge_floor": 2000,
+    "units_low": 2000,
+    "units_mid": 2200,
+    "units_high": 3520,
+    "units_basis": "BSR curve",
+    "revenue_mid": null,
+    "stars": 4.0,
+    "reviews": 743,
+    "search_pos": {
+     "high protein oats": 18
+    },
+    "best_pos": 18,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": false,
+    "seller": ""
+   },
+   "prev": null,
+   "series": [
+    {
+     "run_id": "2026-12-20T00:00",
+     "price": null,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": null,
+     "rs_per_100g_protein": null,
+     "bsr_grocery": 3888,
+     "bsr_leaf": 31,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "2K+",
+     "badge_floor": 2000,
+     "units_low": 2000,
+     "units_mid": 2200,
+     "units_high": 3520,
+     "units_basis": "BSR curve",
+     "revenue_mid": null,
+     "stars": 4.0,
+     "reviews": 743,
+     "search_pos": {
+      "high protein oats": 18
+     },
+     "best_pos": 18,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": false,
+     "seller": ""
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "critical",
+   "type": "Out of stock",
+   "asin": "B0FPLHX4LB",
+   "label": "Yogabar 26% Kesar Pista Kulfi",
+   "text": "Listing shows out of stock"
+  }
+ ],
+ "watchlist": [
+  {
+   "asin": "B0FXMKDDM4",
+   "title": "Yogabar 26% High Protein Oats (Variety Pack of 2) | Dark Chocolate, Fruits Nuts and Seeds| 26 g Protein per 100g & No added sugar | With Pro",
+   "price": 749.0,
+   "stars": 4.3,
+   "reviews": 191.0,
+   "badge": "900+",
+   "badge_floor": 900,
+   "positions": {
+    "protein oats": 18
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0GL1LKKP5",
+   "title": "Sundrop Heart 27g High Protein Dark Chocolate Oats, 500g | Zero Added Sugar | Added Whey Protein with Almonds, Raisins, Pumpkin, Sunflower &",
+   "price": 199.0,
+   "stars": 3.8,
+   "reviews": 102.0,
+   "badge": "700+",
+   "badge_floor": 700,
+   "positions": {
+    "high protein oats": 15
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0D6W8M1W3",
+   "title": "Doctors Choice 25g High Protein Strawberry Oats - 750g, Made with Real Strawberries, Gluten Free, No Refined Sugar, High Fibre, With Almonds",
+   "price": 589.0,
+   "stars": 4.2,
+   "reviews": 612.0,
+   "badge": "700+",
+   "badge_floor": 700,
+   "positions": {
+    "protein oats": 21
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0HGQS1PD6",
+   "title": "Saffola 21g High Protein Oats | 1kg | High fibre | Instant rolled oats | Soft & Creamy",
+   "price": 500.0,
+   "stars": 4.4,
+   "reviews": 7.0,
+   "badge": "700+",
+   "badge_floor": 700,
+   "positions": {
+    "high protein oats": 32
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0GQ3D6881",
+   "title": "Doctor’s Choice 25g High Protein Banana Oats - 750g, Banana Caramel Flavour, Made with Real Bananas, No Refined Sugar, Gluten Free, With Alm",
+   "price": 553.0,
+   "stars": 4.2,
+   "reviews": 284.0,
+   "badge": "500+",
+   "badge_floor": 500,
+   "positions": {
+    "protein oats": 20
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0FDKK2BY9",
+   "title": "ALPINO 24% High Protein Super Oats Classic Coffee 1kg – Rolled Oats, Natural Peanut Butter, Coffee Extract, Jaggery Powder – 24g Protein, So",
+   "price": 506.0,
+   "stars": 4.2,
+   "reviews": 260.0,
+   "badge": "500+",
+   "badge_floor": 500,
+   "positions": {
+    "high protein oats": 31
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0HN2DD66W",
+   "title": "Yogabar 20% High Protein Oats 1 Kg | Unflavoured | No added sugar |Breakfast Cereal with Wholegrains",
+   "price": 224.1,
+   "stars": null,
+   "reviews": null,
+   "badge": "400+",
+   "badge_floor": 400,
+   "positions": {
+    "high protein oats": 14
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0H8YXL63W",
+   "title": "Tata Soulfull No Cook Millet Hi Protein Oats Berry Chia, 375g, 25g Plant Protein, High Fibre",
+   "price": 264.0,
+   "stars": 4.8,
+   "reviews": 5.0,
+   "badge": "200+",
+   "badge_floor": 200,
+   "positions": {
+    "protein oats": 30
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0HGFPXS2K",
+   "title": "MuscleBlaze High Protein Oats, Apple Cinnamon, 1kg",
+   "price": 619.0,
+   "stars": 4.0,
+   "reviews": 25.0,
+   "badge": "100+",
+   "badge_floor": 100,
+   "positions": {
+    "high protein oats": 20
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0GWD1YDKQ",
+   "title": "MuscleBlaze High Protein Oats, Blue Tokai Cafe Mocha, 1kg",
+   "price": null,
+   "stars": 4.1,
+   "reviews": 117.0,
+   "badge": "100+",
+   "badge_floor": 100,
+   "positions": {
+    "protein oats": 22
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0GX5NVTBT",
+   "title": "MuscleBlaze High Protein Oats, Blue Tokai Cafe Mocha, 400g",
+   "price": 286.0,
+   "stars": 4.1,
+   "reviews": 117.0,
+   "badge": "100+",
+   "badge_floor": 100,
+   "positions": {
+    "high protein oats": 29
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0H8YRTWFG",
+   "title": "Tata Soulfull No Cook Millet Hi Protein Oats Dark Cocoa & Almond, 375g, 25g Plant Protein, 8g High Fibre",
+   "price": 260.0,
+   "stars": 4.2,
+   "reviews": 7.0,
+   "badge": "100+",
+   "badge_floor": 100,
+   "positions": {
+    "protein oats": 36
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0HGQXJRRV",
+   "title": "Saffola 21g High Protein Oats | 375g | High fibre | Instant rolled oats | Soft & Creamy",
+   "price": 99.0,
+   "stars": 5.0,
+   "reviews": 2.0,
+   "badge": "100+",
+   "badge_floor": 100,
+   "positions": {
+    "high protein oats": 41
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0DPZJJG48",
+   "title": "Bagrry’s High Protein Oats with 25g Protein per 100g- 750g Pouch | Dark Chocolate Oats with Raisins & Pumpkin Seeds | Whey Protein & Plant P",
+   "price": 362.0,
+   "stars": 4.3,
+   "reviews": 108.0,
+   "badge": "100+",
+   "badge_floor": 100,
+   "positions": {
+    "high protein oats": 47
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0H3TJSZJG",
+   "title": "Manna High Protein Oats 1kg Chocolate, 26g Protein & 11g Fibre per 100g, Plant Protein with Soy & Brown Rice isolate. Raisins, Almonds, Pump",
+   "price": 425.0,
+   "stars": 4.5,
+   "reviews": 13.0,
+   "badge": "50+",
+   "badge_floor": 50,
+   "positions": {
+    "high protein oats": 17
+   },
+   "challenger": false
+  }
+ ],
+ "sowhat": [
+  "Protein per rupee: Yogabar 26% Fruits, Nuts & Seeds gives the cheapest protein at ₹124 per 100 g, vs ₹280 for Doctor's Choice 28g Dark Choco Berry. A new launch priced under ₹124/100 g protein would lead the category on value.",
+  "Price bands: ₹400-549/kg holds about 70% of estimated top-10 revenue.",
+  "Concentration: the top two (Pintola 26g Dark Chocolate, Yogabar 26% Dark Chocolate) take about 75% of estimated top-10 revenue; the rest of the field is fragmented."
+ ],
+ "price_bands": [
+  {
+   "band": "Under ₹400/kg",
+   "count": 2,
+   "labels": [
+    "Yogabar 26% Dark Chocolate",
+    "Yogabar 26% Fruits, Nuts & Seeds"
+   ],
+   "revenue_share_pct": 23.3
+  },
+  {
+   "band": "₹400-549/kg",
+   "count": 5,
+   "labels": [
+    "Pintola 26g Dark Chocolate",
+    "Alpino 25% Chocolate",
+    "Saffola 25g High Protein",
+    "Alpino 27% Dark Chocolate",
+    "Pintola 26g Masala Oats"
+   ],
+   "revenue_share_pct": 69.9
+  },
+  {
+   "band": "₹550-699/kg",
+   "count": 2,
+   "labels": [
+    "MuscleBlaze Cocoa Rich Chocolate",
+    "PRO.FITNESS 27g Dark Chocolate"
+   ],
+   "revenue_share_pct": 2.8
+  },
+  {
+   "band": "₹700+/kg",
+   "count": 1,
+   "labels": [
+    "Doctor's Choice 28g Dark Choco Berry"
+   ],
+   "revenue_share_pct": 4.0
+  }
+ ]
+}

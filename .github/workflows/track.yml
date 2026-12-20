@@ -1,0 +1,63 @@
+name: Daily snapshot and publish
+
+on:
+  schedule:
+    - cron: "0 1 * * *"        # 01:00 UTC = 06:30 IST. GitHub can start scheduled jobs a few minutes late.
+  workflow_dispatch:            # "Run workflow" button in the Actions tab
+    inputs:
+      scrape:
+        description: "Collect a new snapshot from Amazon (untick to only rebuild the page)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/**", "config/**"]   # code or config change: rebuild the page, no scrape
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tracker
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Seed day-0 baseline (first run only)
+        run: python scripts/seed_day0.py
+
+      - name: Collect snapshot from Amazon via Apify
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.scrape)
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python scripts/collect.py ${{ github.event_name == 'schedule' && 'scheduled' || 'manual' }}
+
+      - name: Calculate metrics
+        run: python scripts/transform.py
+
+      - name: Save history to the repo
+        run: |
+          git config user.name "tracker-bot"
+          git config user.email "tracker-bot@users.noreply.github.com"
+          git add data site/data.json
+          git diff --cached --quiet || git commit -m "Snapshot $(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M') IST"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

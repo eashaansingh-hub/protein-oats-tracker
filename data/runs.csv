@@ -1,0 +1,2 @@
+run_id,run_ts_ist,run_type,status,product_rows,search_rows,message
+2026-12-20T00:00,2026-12-20 00:00,day0,SUCCEEDED,13,60,"Day-0 baseline snapshot (19-20 Dec 2026, Task 1)"
