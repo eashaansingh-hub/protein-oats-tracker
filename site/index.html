@@ -228,7 +228,7 @@ function signals(d, P){
     <li><b>Opening</b>: a gap a new product could use. Out of stock for 3+ days; a price rise or rank drop held for ${R.sustain_days||7}+ days; 1K+ sales a month on under 300 reviews; protein priced 30%+ above the median; the only savoury product; rating under 4.0.</li>
     <li><b>Note</b>: context. Category leader (30%+ of top-10 revenue); deepest discount vs MRP; cheapest protein today.</li>
     <li>Each rule has a fixed urgency score. A product shows its highest-scoring signal, plus a second only if that one is also urgent. The six most urgent products are listed.</li></ul>
-    <p style="margin:0">The same data always produces the same text; no AI is involved.</p>`;
+    <p style="margin:0">Deterministic rules, so the dashboard gives consistent insights.</p>`;
   const btn = document.getElementById("rulesBtn"), box = document.getElementById("rules");
   btn.onclick = () => { const o = box.classList.toggle("open"); btn.setAttribute("aria-expanded", o); btn.textContent = o ? "Hide rules" : "How these are decided"; };
   const order = {critical:0, warning:1, info:2};
