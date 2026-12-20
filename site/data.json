@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_ist": "2026-12-20 23:35",
+  "generated_at_ist": "2026-12-20 23:49",
   "category": "Protein Oats",
   "marketplace": "amazon.in",
   "keywords": [
@@ -18,9 +18,9 @@
   ],
   "last_success": "Day 0 (19-20 Dec)",
   "last_attempt": {
-   "run_id": "2026-12-20T23:34",
+   "run_id": "2026-12-20T23:49",
    "status": "FAILED",
-   "message": "HTTPError: HTTP Error 401: Unauthorized",
+   "message": "RuntimeError: Apify rejected the token (HTTP 401); copy the Personal API token from Apify > Settings > API & Integrations",
    "type": "manual"
   },
   "curve": {
