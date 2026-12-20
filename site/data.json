@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_ist": "2026-12-20 23:54",
+  "generated_at_ist": "2026-12-21 00:15",
   "category": "Protein Oats",
   "marketplace": "amazon.in",
   "keywords": [
@@ -42,7 +42,8 @@
   "alert_rules": {
    "price_move_pct": 10,
    "bsr_improvement_pct": 30,
-   "bsr_lookback_days": 7
+   "bsr_lookback_days": 7,
+   "sustain_days": 7
   }
  },
  "products": [
@@ -185,12 +186,6 @@
      "tone": "info",
      "text": "Category leader: about 54% of top-10 revenue",
      "so_what": "The benchmark for format, price and claims."
-    },
-    {
-     "priority": 62,
-     "tone": "threat",
-     "text": "Fastest review growth (+30 a day)",
-     "so_what": "Strong recent sales momentum."
     }
    ]
   },
@@ -468,9 +463,9 @@
    "asin": "B0GGHLBJL3",
    "tier": "top10",
    "brand": "Saffola",
-   "label": "Saffola 25g High Protein",
-   "short": "Saffola 25g",
-   "flavour": "Almond, Raisin & Seeds",
+   "label": "Saffola 25g High Protein Chocolate",
+   "short": "Saffola 25g Choc",
+   "flavour": "Chocolate (with almonds, raisins, pumpkin & chia seeds)",
    "protein_g_per_100g": 25,
    "pack_g": 1000,
    "protein_source": "title (25g)",
@@ -599,10 +594,10 @@
    ],
    "signals": [
     {
-     "priority": 95,
-     "tone": "threat",
-     "text": "Price cut 40% since the last snapshot (₹499 → ₹299)",
-     "so_what": "Likely defending rank or clearing stock; watch whether its BSR improves next run."
+     "priority": 88,
+     "tone": "watch",
+     "text": "Price cut 40%, first seen 20 Dec 23:54 (₹499 → ₹299)",
+     "so_what": "Too early to call: could be a short deal. Counts as a threat if it holds for 7 days."
     },
     {
      "priority": 72,
@@ -750,7 +745,7 @@
      "priority": 58,
      "tone": "opp",
      "text": "Premium: ₹280 per 100 g protein, 48% above median",
-     "so_what": "Proof that shoppers pay more for a stronger claim; check what it claims."
+     "so_what": "Shoppers pay more for a stronger claim; check what it claims."
     }
    ]
   },
@@ -1297,10 +1292,10 @@
    ],
    "signals": [
     {
-     "priority": 100,
-     "tone": "opp",
-     "text": "Out of stock",
-     "so_what": "Its searchers are going to rivals; a short window to win trial with ads or coupons."
+     "priority": 92,
+     "tone": "watch",
+     "text": "Out of stock in the latest snapshot",
+     "so_what": "Becomes an opening if it stays out for 3+ days."
     },
     {
      "priority": 52,
@@ -1861,10 +1856,10 @@
    ],
    "signals": [
     {
-     "priority": 100,
-     "tone": "opp",
-     "text": "Out of stock",
-     "so_what": "Its searchers are going to rivals; a short window to win trial with ads or coupons."
+     "priority": 92,
+     "tone": "watch",
+     "text": "Out of stock in the latest snapshot",
+     "so_what": "Becomes an opening if it stays out for 3+ days."
     }
    ]
   }
@@ -1874,7 +1869,7 @@
    "level": "warning",
    "type": "Price move",
    "asin": "B0GGHLBJL3",
-   "label": "Saffola 25g High Protein",
+   "label": "Saffola 25g High Protein Chocolate",
    "text": "Price cut 40% to ₹299 (was ₹499)"
   },
   {
@@ -2090,10 +2085,10 @@
   }
  ],
  "sowhat": [
-  "Protein per rupee: Saffola 25g High Protein gives the cheapest protein at ₹120 per 100 g, vs ₹280 for Doctor's Choice 28g Dark Choco Berry. A new launch priced under ₹120/100 g protein would lead the category on value.",
+  "Protein per rupee: Saffola 25g High Protein Chocolate gives the cheapest protein at ₹120 per 100 g, vs ₹280 for Doctor's Choice 28g Dark Choco Berry. A new launch priced under ₹120/100 g protein would lead the category on value.",
   "Price bands: ₹400-549/kg holds about 64% of estimated top-10 revenue.",
   "Concentration: the top two (Pintola 26g Dark Chocolate, Yogabar 26% Dark Chocolate) take about 77% of estimated top-10 revenue; the rest of the field is fragmented.",
-  "Discounting is the norm: 5 of 10 sell 20%+ below MRP, led by Saffola 25g (50% off), Yogabar Fruit & Nut (34% off), Yogabar Dark Choc (27% off). Plan a launch price against these selling prices, not the MRPs."
+  "Discounting is the norm: 5 of 10 sell 20%+ below MRP, led by Saffola 25g Choc (50% off), Yogabar Fruit & Nut (34% off), Yogabar Dark Choc (27% off). Plan a launch price against these selling prices, not the MRPs."
  ],
  "price_bands": [
   {
@@ -2101,7 +2096,7 @@
    "count": 3,
    "labels": [
     "Yogabar 26% Dark Chocolate",
-    "Saffola 25g High Protein",
+    "Saffola 25g High Protein Chocolate",
     "Yogabar 26% Fruits, Nuts & Seeds"
    ],
    "revenue_share_pct": 28.3

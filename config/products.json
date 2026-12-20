@@ -11,7 +11,8 @@
   "alert_rules": {
     "price_move_pct": 10,
     "bsr_improvement_pct": 30,
-    "bsr_lookback_days": 7
+    "bsr_lookback_days": 7,
+    "sustain_days": 7
   },
   "products": [
     {
@@ -58,9 +59,9 @@
       "asin": "B0GGHLBJL3",
       "tier": "top10",
       "brand": "Saffola",
-      "label": "Saffola 25g High Protein",
-      "short": "Saffola 25g",
-      "flavour": "Almond, Raisin & Seeds",
+      "label": "Saffola 25g High Protein Chocolate",
+      "short": "Saffola 25g Choc",
+      "flavour": "Chocolate (with almonds, raisins, pumpkin & chia seeds)",
       "protein_g_per_100g": 25,
       "pack_g": 1000,
       "protein_source": "title (25g)",
