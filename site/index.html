@@ -42,6 +42,21 @@ h3{font-size:13px;margin:0 0 8px;color:var(--text-2);font-weight:600;text-transf
 .grid{display:grid;gap:14px}
 .kpis{grid-template-columns:repeat(4,1fr);margin-bottom:14px}
 .two{grid-template-columns:1fr 1fr;margin-bottom:14px}
+.signals-row{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);margin-bottom:14px}
+@media (max-width:900px){.signals-row{grid-template-columns:1fr}}
+.alertstrip{display:flex;flex-wrap:wrap;gap:6px;margin:-2px 0 10px}
+.sig{display:grid;grid-template-columns:minmax(150px,190px) minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--border)}
+.sig:first-child{border-top:0}
+.sig .who{font-weight:600}
+.sig .who small{display:block;font-weight:400;color:var(--text-3);font-size:12px}
+.sig .line{display:flex;gap:8px;align-items:baseline;margin-bottom:3px}
+.sig .line:last-child{margin-bottom:0}
+.sig .what b{font-weight:600}
+.sig .what span{color:var(--text-2)}
+.tone{flex:none;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;white-space:nowrap}
+.tone.opp{color:var(--good);background:var(--good-soft)}
+.tone.threat{color:var(--crit);background:var(--crit-soft)}
+.tone.info{color:var(--text-2);background:var(--surface-2)}
 .three{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);margin-bottom:14px}
 .card{min-width:0}
 #pick{max-width:62%}
@@ -103,8 +118,12 @@ a{color:var(--accent)}
 
   <div class="grid kpis" id="kpis"></div>
 
-  <div class="grid two">
-    <div class="card"><h2>Alerts <span class="muted" id="alertcount" style="font-weight:400"></span></h2><div id="alerts"></div></div>
+  <div class="grid signals-row">
+    <div class="card">
+      <h2>What's happening: top signals today</h2>
+      <div class="alertstrip" id="alerts"></div>
+      <div id="signals"></div>
+    </div>
     <div class="card"><h2>So what for NPD</h2><ul class="sw" id="sowhat"></ul></div>
   </div>
 
@@ -191,14 +210,21 @@ function render(d){
   ];
   document.getElementById("kpis").innerHTML = kpis.map(k=>`<div class="card kpi"><h3>${k[0]}</h3><div class="v">${k[1]}</div><div class="n">${k[2]}</div></div>`).join("");
 
-  // Alerts and so-what
-  document.getElementById("alertcount").textContent = `(${d.alerts.length})`;
+  // Alerts strip, product signals and so-what
   const order = {critical:0, warning:1, info:2};
-  document.getElementById("alerts").innerHTML = d.alerts.length ? d.alerts.slice().sort((a,b)=>order[a.level]-order[b.level]).map(a =>
-    `<div class="alert"><span class="tag ${a.level}">${a.level==="critical"?"■":a.level==="warning"?"▲":"●"} ${esc(a.type)}</span><div><b>${esc(a.label)}</b><br><span class="muted">${esc(a.text)}</span></div></div>`).join("")
-    : '<p class="muted">No alerts in the latest snapshot.</p>';
   const rules = M.alert_rules;
-  document.getElementById("alerts").insertAdjacentHTML("beforeend", `<p class="muted" style="font-size:12px;margin:10px 0 0">Rules: price move ≥${rules.price_move_pct}%, grocery BSR better by ≥${rules.bsr_improvement_pct}% (vs ${rules.bsr_lookback_days} days ago, or the last snapshot until a week of history exists), out of stock, Buy Box seller change, untracked protein oats selling at or above the top-10 entry bar.</p>`);
+  const ruleTxt = `Alert rules: price move ≥${rules.price_move_pct}%, grocery BSR better by ≥${rules.bsr_improvement_pct}% week on week, out of stock, Buy Box seller change, untracked protein oats selling at or above the top-10 entry bar.`;
+  document.getElementById("alerts").innerHTML = (d.alerts.length ? `<span class="muted" style="font-size:12px;align-self:center">Alerts (${d.alerts.length}):</span>` + d.alerts.slice().sort((a,b)=>order[a.level]-order[b.level]).map(a =>
+    `<span class="tag ${a.level}" title="${esc(a.text)}">${a.level==="critical"?"■":a.level==="warning"?"▲":"●"} ${esc(a.type)}: ${esc(a.label.length>34?a.label.slice(0,34)+"…":a.label)}</span>`).join("")
+    : '<span class="muted" style="font-size:12px">No alerts in the latest snapshot.</span>') + `<span class="muted" title="${esc(ruleTxt)}" style="font-size:12px;align-self:center;cursor:help">ⓘ rules</span>`;
+  const toneLabel = {opp:"● Opening", threat:"▲ Threat", info:"● Note"};
+  // Keep it light: the 6 most important top-10 products, 1 signal each (a 2nd only if it is urgent).
+  const sigRows = P.filter(p=>p.tier==="top10" && p.latest && p.latest.run_id && p.signals && p.signals.length && p.signals[0].priority>=50)
+    .sort((a,b)=>b.signals[0].priority-a.signals[0].priority).slice(0,6);
+  const sub = p => [p.latest.badge ? esc(p.latest.badge)+" bought/mo" : "", p.latest.price ? rs(p.latest.price) : ""].filter(Boolean).join(" · ");
+  document.getElementById("signals").innerHTML = sigRows.map(p => `<div class="sig"><div class="who">${esc(p.short)}<small>${sub(p)}</small></div><div>${
+    p.signals.filter((s,i)=>i===0||s.priority>=80).map(s=>`<div class="line"><span class="tone ${s.tone}">${toneLabel[s.tone]}</span><div class="what"><b>${esc(s.text)}</b>. <span>${esc(s.so_what)}</span></div></div>`).join("")}</div></div>`).join("")
+    || '<p class="muted">No notable product signals in the latest snapshot.</p>';
   document.getElementById("sowhat").innerHTML = d.sowhat.map(s=>`<li>${esc(s).replace(/^([^:]+):/,"<b>$1:</b>")}</li>`).join("");
 
   charts(d, top);

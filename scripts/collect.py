@@ -79,7 +79,9 @@ def net_grams(attrs):
 
 def product_row(it, meta):
     ranks = it.get("bestsellerRanks") or []
-    grocery = next((r for r in ranks if "grocery" in str(r.get("category", "")).lower()), None)
+    # The all-grocery rank is the one whose link is the top-level grocery Best Sellers list.
+    # (Some listings rank in "Amazon Launchpad > Grocery" instead; that is a different list.)
+    grocery = next((r for r in ranks if str(r.get("url", "")).rstrip("/").endswith("/gp/bestsellers/grocery")), None)
     leaf = next((r for r in reversed(ranks) if r is not grocery), None)
     seller = it.get("seller") or {}
     return dict(meta,

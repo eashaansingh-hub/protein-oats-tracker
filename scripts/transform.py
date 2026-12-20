@@ -221,6 +221,68 @@ def main():
             alerts.append({"level": "info", "type": "New entrant", "asin": w["asin"], "label": w["title"][:60],
                            "text": f"Untracked protein oats with {w['badge']} bought/month, at or above the top-10 entry bar ({entry_bar:,}+)"})
 
+    # ---------- product signals: deterministic, ranked, max 2 per product ----------
+    # Each rule = (priority, tone, headline, implication). Tone is from the point of view of a new
+    # entrant: opp (an opening for us), threat (a competitor getting stronger), info (context).
+    vals = sorted(p["latest"]["rs_per_100g_protein"] for p in top10 if p["latest"].get("rs_per_100g_protein"))
+    med_val = vals[len(vals) // 2] if vals else None
+    discs = [p["latest"].get("discount_pct") or 0 for p in top10]
+    max_disc = max(discs) if discs else 0
+    vel = [p["latest"].get("review_velocity_per_day") for p in top10 if p["latest"].get("review_velocity_per_day")]
+    max_vel = max(vel) if vel else None
+    savoury = [p for p in top10 if "savoury" in (p.get("flavour") or "").lower()]
+    for p in products:
+        L, P, s = p["latest"], p["prev"], []
+        last_badge = next((x["badge"] for x in reversed(p["series"]) if x.get("badge")), "")
+        if not L:
+            p["signals"] = []
+            continue
+        if L.get("in_stock") is False:
+            s.append((100, "opp", "Out of stock", "Its searchers are going to rivals; a short window to win trial with ads or coupons."))
+        ch = L.get("price_change_pct")
+        if ch is not None and abs(ch) >= 3:
+            since = "since the last snapshot"
+            if ch < 0:
+                s.append((95 if abs(ch) >= rules["price_move_pct"] else 70, "threat",
+                          f"Price cut {abs(ch):.0f}% {since} (₹{P['price']:.0f} → ₹{L['price']:.0f})",
+                          "Likely defending rank or clearing stock; watch whether its BSR improves next run."))
+            else:
+                s.append((80 if ch >= rules["price_move_pct"] else 60, "opp",
+                          f"Price up {ch:.0f}% {since} (₹{P['price']:.0f} → ₹{L['price']:.0f})",
+                          "Pricing headroom: if its rank holds, the category tolerates higher prices."))
+        if P and L.get("bsr_grocery") and P.get("bsr_grocery"):
+            imp = (P["bsr_grocery"] - L["bsr_grocery"]) / P["bsr_grocery"] * 100
+            if imp >= rules["bsr_improvement_pct"]:
+                s.append((90, "threat", f"Rank up {imp:.0f}% (#{P['bsr_grocery']:,} → #{L['bsr_grocery']:,})", "Gaining momentum; check what changed (price, coupon, ads, new reviews)."))
+            elif imp <= -rules["bsr_improvement_pct"]:
+                s.append((75, "opp", f"Rank down {abs(imp):.0f}% (#{P['bsr_grocery']:,} → #{L['bsr_grocery']:,})", "Losing share; demand is moving to other listings."))
+        if P and L.get("seller") and P.get("seller") and L["seller"] != P["seller"]:
+            s.append((85, "info", f"Buy Box moved to {L['seller']}", "A new seller controls the price; expect price moves."))
+        d = L.get("discount_pct")
+        if d is not None and d >= 20 and d == max_disc and p["tier"] == "top10":
+            s.append((72, "info", f"Deepest discount in the top 10: {d:.0f}% below MRP",
+                      "Its real price point is ₹{:.0f}, not the ₹{:.0f} MRP; benchmark a launch against this.".format(L["price"], L["mrp"])))
+        rv = L.get("rs_per_100g_protein")
+        if rv and vals and rv == vals[0] and p["tier"] == "top10":
+            s.append((68, "threat", f"Best protein value in the top 10 (₹{rv:.0f} per 100 g protein)", "Sets the value floor a new SKU must beat or justify against."))
+        elif rv and med_val and rv >= med_val * 1.3:
+            s.append((58, "opp", f"Premium: ₹{rv:.0f} per 100 g protein, {round((rv / med_val - 1) * 100)}% above median",
+                      "Proof that shoppers pay more for a stronger claim; check what it claims."))
+        if (L.get("reviews") or 0) < 300 and (L.get("badge_floor") or 0) >= 1000:
+            s.append((66, "opp", f"Selling {L['badge']}/month on only {L['reviews']} reviews",
+                      "A newer listing winning fast; reviews are not the barrier to entry here."))
+        share = L.get("revenue_share_pct")
+        if share and share >= 30:
+            s.append((64, "info", f"Category leader: about {share:.0f}% of top-10 revenue", "The benchmark for format, price and claims."))
+        if p in savoury and len(savoury) == 1:
+            s.append((52, "opp", "Only savoury product in the top 10", f"It sold {last_badge}/month before going out of stock: proof of demand for non-sweet formats." if L.get("in_stock") is False else f"Already selling {last_badge}/month: proof of demand for non-sweet formats."))
+        if L.get("stars") and L["stars"] < 4.0:
+            s.append((50, "opp", f"Weakest rating ({L['stars']}★)", "Read its 1–3★ reviews for complaints a new product can fix."))
+        if max_vel and L.get("review_velocity_per_day") == max_vel and max_vel >= 5:
+            s.append((62, "threat", f"Fastest review growth (+{max_vel:.0f} a day)", "Strong recent sales momentum."))
+        s.sort(key=lambda x: -x[0])
+        p["signals"] = [{"priority": a, "tone": b, "text": c, "so_what": e} for a, b, c, e in s[:2]]
+
     # ---------- so what ----------
     sowhat = []
     priced = [p for p in top10 if p["latest"].get("rs_per_100g_protein")]
@@ -248,8 +310,10 @@ def main():
                       f"of estimated top-10 revenue; the rest of the field is fragmented.")
     disc = [p for p in top10 if (p["latest"].get("discount_pct") or 0) >= 20]
     if disc:
-        sowhat.append("Discounting to hold rank: " + ", ".join(f"{p['label']} ({p['latest']['discount_pct']:.0f}% off MRP)" for p in sorted(disc, key=lambda p: -p['latest']['discount_pct']))
-                      + ". Expect a launch at full MRP to compete against these effective prices, not the MRP.")
+        dd = sorted(disc, key=lambda p: -p['latest']['discount_pct'])
+        sowhat.append(f"Discounting is the norm: {len(disc)} of {len(top10)} sell 20%+ below MRP, led by "
+                      + ", ".join(f"{p['short']} ({p['latest']['discount_pct']:.0f}% off)" for p in dd[:3])
+                      + ". Plan a launch price against these selling prices, not the MRPs.")
 
     meta = {
         "generated_at_ist": now_ist().strftime("%Y-%m-%d %H:%M"),
