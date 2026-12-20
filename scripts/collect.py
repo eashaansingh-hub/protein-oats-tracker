@@ -120,6 +120,13 @@ def main():
     try:
         if not token:
             raise RuntimeError("APIFY_TOKEN secret is not set")
+        # Safe diagnostics: shape only, never the value.
+        print(f"[collect] token check: length {len(token)}, starts with 'apify_api_': {token.startswith('apify_api_')}")
+        try:
+            me = api("GET", "/users/me", token)["data"]
+            print(f"[collect] token accepted for Apify user '{me.get('username')}', plan {(me.get('plan') or {}).get('id') if isinstance(me.get('plan'), dict) else me.get('plan')}")
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(f"Apify rejected the token (HTTP {e.code}); copy the Personal API token from Apify > Settings > API & Integrations") from e
         asins = [p["asin"] for p in cfg["products"]]
         budget = float(cfg.get("max_charge_usd_per_run", 0.10))
         r1 = start(token, {"asins": asins, "domain": cfg["marketplace"]}, round(budget * 0.6, 3))
