@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at_ist": "2026-12-22 07:22",
+  "generated_at_ist": "2026-12-23 07:21",
   "category": "Protein Oats",
   "marketplace": "amazon.in",
   "keywords": [
@@ -35,24 +35,31 @@
     "type": "scheduled",
     "status": "SUCCEEDED",
     "message": "products run SUCCEEDED, search run SUCCEEDED"
+   },
+   {
+    "run_id": "2026-12-23T07:21",
+    "label": "23 Dec 07:21",
+    "type": "scheduled",
+    "status": "SUCCEEDED",
+    "message": "products run SUCCEEDED, search run SUCCEEDED"
    }
   ],
-  "last_success": "22 Dec 07:22",
+  "last_success": "23 Dec 07:21",
   "last_attempt": {
-   "run_id": "2026-12-22T07:22",
+   "run_id": "2026-12-23T07:21",
    "status": "SUCCEEDED",
    "message": "products run SUCCEEDED, search run SUCCEEDED",
    "type": "scheduled"
   },
   "curve": {
-   "a": 5817226.6284,
-   "b": 1.0442,
-   "n": 77,
-   "r2": 0.77,
+   "a": 5705622.3192,
+   "b": 1.0387,
+   "n": 87,
+   "r2": 0.79,
    "fallback": false
   },
   "entry_bar_badge": 0,
-  "total_revenue_mid": 51668729,
+  "total_revenue_mid": 52738652,
   "alert_rules": {
    "price_move_pct": 10,
    "bsr_improvement_pct": 30,
@@ -73,6 +80,39 @@
    "protein_source": "title + bullets (per 100g)",
    "url": "https://www.amazon.in/dp/B0CWH4NT7V",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 475.0,
+    "mrp": 620.0,
+    "discount_pct": 23.4,
+    "coupon": "",
+    "price_per_kg": 475,
+    "rs_per_100g_protein": 182.7,
+    "bsr_grocery": 86,
+    "bsr_leaf": 1,
+    "bsr_leaf_category": "Porridge",
+    "badge": "50K+",
+    "badge_floor": 50000,
+    "units_low": 50000,
+    "units_mid": 55835,
+    "units_high": 89336,
+    "units_basis": "BSR curve",
+    "revenue_mid": 26521625,
+    "stars": 4.3,
+    "reviews": 8442,
+    "search_pos": {
+     "high protein oats": 1
+    },
+    "best_pos": 1,
+    "best_seller": true,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "Amazon Retail",
+    "price_change_pct": 0.0,
+    "bsr_change": -8,
+    "review_velocity_per_day": 33.0,
+    "revenue_share_pct": 50.3
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 475.0,
     "mrp": 620.0,
@@ -94,39 +134,6 @@
     "reviews": 8409,
     "search_pos": {
      "protein oats": 1
-    },
-    "best_pos": 1,
-    "best_seller": true,
-    "amazons_choice": false,
-    "in_stock": true,
-    "seller": "Amazon Retail",
-    "price_change_pct": -2.1,
-    "bsr_change": 2,
-    "review_velocity_per_day": 26.3,
-    "revenue_share_pct": 50.6
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 485.0,
-    "mrp": 620.0,
-    "discount_pct": 21.8,
-    "coupon": "",
-    "price_per_kg": 485,
-    "rs_per_100g_protein": 186.5,
-    "bsr_grocery": 92,
-    "bsr_leaf": 1,
-    "bsr_leaf_category": "Porridge",
-    "badge": "50K+",
-    "badge_floor": 50000,
-    "units_low": 50000,
-    "units_mid": 55000,
-    "units_high": 88000,
-    "units_basis": "BSR curve",
-    "revenue_mid": 26675000,
-    "stars": 4.3,
-    "reviews": 8383,
-    "search_pos": {
-     "high protein oats": 1
     },
     "best_pos": 1,
     "best_seller": true,
@@ -250,13 +257,42 @@
      "amazons_choice": false,
      "in_stock": true,
      "seller": "Amazon Retail"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 475.0,
+     "mrp": 620.0,
+     "discount_pct": 23.4,
+     "coupon": "",
+     "price_per_kg": 475,
+     "rs_per_100g_protein": 182.7,
+     "bsr_grocery": 86,
+     "bsr_leaf": 1,
+     "bsr_leaf_category": "Porridge",
+     "badge": "50K+",
+     "badge_floor": 50000,
+     "units_low": 50000,
+     "units_mid": 55835,
+     "units_high": 89336,
+     "units_basis": "BSR curve",
+     "revenue_mid": 26521625,
+     "stars": 4.3,
+     "reviews": 8442,
+     "search_pos": {
+      "high protein oats": 1
+     },
+     "best_pos": 1,
+     "best_seller": true,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": "Amazon Retail"
     }
    ],
    "signals": [
     {
      "priority": 64,
      "tone": "info",
-     "text": "Category leader: about 51% of top-10 revenue",
+     "text": "Category leader: about 50% of top-10 revenue",
      "so_what": "The benchmark for format, price and claims."
     }
    ]
@@ -273,6 +309,39 @@
    "protein_source": "title (26%)",
    "url": "https://www.amazon.in/dp/B0FPLDFK2W",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 359.0,
+    "mrp": 490.0,
+    "discount_pct": 26.7,
+    "coupon": "",
+    "price_per_kg": 359,
+    "rs_per_100g_protein": 138.1,
+    "bsr_grocery": 124,
+    "bsr_leaf": 2,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "20K+",
+    "badge_floor": 20000,
+    "units_low": 22908,
+    "units_mid": 38180,
+    "units_high": 61088,
+    "units_basis": "BSR curve",
+    "revenue_mid": 13706620,
+    "stars": 4.2,
+    "reviews": 3608,
+    "search_pos": {
+     "high protein oats": 2
+    },
+    "best_pos": 2,
+    "best_seller": false,
+    "amazons_choice": true,
+    "in_stock": true,
+    "seller": "RK World Infocom Pvt Ltd",
+    "price_change_pct": 0.0,
+    "bsr_change": -12,
+    "review_velocity_per_day": 19.0,
+    "revenue_share_pct": 26.0
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 359.0,
     "mrp": 490.0,
@@ -285,48 +354,15 @@
     "bsr_leaf_category": "Oatmeal",
     "badge": "20K+",
     "badge_floor": 20000,
-    "units_low": 20655,
-    "units_mid": 34424,
-    "units_high": 55079,
+    "units_low": 20812,
+    "units_mid": 34687,
+    "units_high": 55499,
     "units_basis": "BSR curve",
-    "revenue_mid": 12358216,
+    "revenue_mid": 12452633,
     "stars": 4.2,
     "reviews": 3589,
     "search_pos": {
      "protein oats": 2
-    },
-    "best_pos": 2,
-    "best_seller": false,
-    "amazons_choice": true,
-    "in_stock": true,
-    "seller": "RK World Infocom Pvt Ltd",
-    "price_change_pct": 0.0,
-    "bsr_change": 4,
-    "review_velocity_per_day": 17.2,
-    "revenue_share_pct": 23.9
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 359.0,
-    "mrp": 490.0,
-    "discount_pct": 26.7,
-    "coupon": "",
-    "price_per_kg": 359,
-    "rs_per_100g_protein": 138.1,
-    "bsr_grocery": 132,
-    "bsr_leaf": 2,
-    "bsr_leaf_category": "Oatmeal",
-    "badge": "20K+",
-    "badge_floor": 20000,
-    "units_low": 21309,
-    "units_mid": 35514,
-    "units_high": 56823,
-    "units_basis": "BSR curve",
-    "revenue_mid": 12749526,
-    "stars": 4.2,
-    "reviews": 3572,
-    "search_pos": {
-     "high protein oats": 2
     },
     "best_pos": 2,
     "best_seller": false,
@@ -348,11 +384,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "20K+",
      "badge_floor": 20000,
-     "units_low": 21309,
-     "units_mid": 35514,
-     "units_high": 56823,
+     "units_low": 21467,
+     "units_mid": 35779,
+     "units_high": 57246,
      "units_basis": "BSR curve",
-     "revenue_mid": 12749526,
+     "revenue_mid": 12844661,
      "stars": 4.2,
      "reviews": 3550,
      "search_pos": {
@@ -377,11 +413,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "20K+",
      "badge_floor": 20000,
-     "units_low": 21309,
-     "units_mid": 35514,
-     "units_high": 56823,
+     "units_low": 21467,
+     "units_mid": 35779,
+     "units_high": 57246,
      "units_basis": "BSR curve",
-     "revenue_mid": 12749526,
+     "revenue_mid": 12844661,
      "stars": 4.2,
      "reviews": 3567,
      "search_pos": {
@@ -406,11 +442,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "20K+",
      "badge_floor": 20000,
-     "units_low": 21309,
-     "units_mid": 35514,
-     "units_high": 56823,
+     "units_low": 21467,
+     "units_mid": 35779,
+     "units_high": 57246,
      "units_basis": "BSR curve",
-     "revenue_mid": 12749526,
+     "revenue_mid": 12844661,
      "stars": 4.2,
      "reviews": 3572,
      "search_pos": {
@@ -435,11 +471,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "20K+",
      "badge_floor": 20000,
-     "units_low": 20655,
-     "units_mid": 34424,
-     "units_high": 55079,
+     "units_low": 20812,
+     "units_mid": 34687,
+     "units_high": 55499,
      "units_basis": "BSR curve",
-     "revenue_mid": 12358216,
+     "revenue_mid": 12452633,
      "stars": 4.2,
      "reviews": 3589,
      "search_pos": {
@@ -450,9 +486,51 @@
      "amazons_choice": true,
      "in_stock": true,
      "seller": "RK World Infocom Pvt Ltd"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 359.0,
+     "mrp": 490.0,
+     "discount_pct": 26.7,
+     "coupon": "",
+     "price_per_kg": 359,
+     "rs_per_100g_protein": 138.1,
+     "bsr_grocery": 124,
+     "bsr_leaf": 2,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "20K+",
+     "badge_floor": 20000,
+     "units_low": 22908,
+     "units_mid": 38180,
+     "units_high": 61088,
+     "units_basis": "BSR curve",
+     "revenue_mid": 13706620,
+     "stars": 4.2,
+     "reviews": 3608,
+     "search_pos": {
+      "high protein oats": 2
+     },
+     "best_pos": 2,
+     "best_seller": false,
+     "amazons_choice": true,
+     "in_stock": true,
+     "seller": "RK World Infocom Pvt Ltd"
     }
    ],
-   "signals": []
+   "signals": [
+    {
+     "priority": 72,
+     "tone": "info",
+     "text": "Deepest discount in the top 10: 27% below MRP",
+     "so_what": "Its real price point is ₹359, not the ₹490 MRP; benchmark a launch against this."
+    },
+    {
+     "priority": 68,
+     "tone": "info",
+     "text": "Cheapest protein in the top 10 today (₹138 per 100 g protein)",
+     "so_what": "Sets today's value floor for the category."
+    }
+   ]
   },
   {
    "asin": "B0BL3MTSSB",
@@ -466,6 +544,39 @@
    "protein_source": "title (25%)",
    "url": "https://www.amazon.in/dp/B0BL3MTSSB",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 475.0,
+    "mrp": 549.0,
+    "discount_pct": 13.5,
+    "coupon": "",
+    "price_per_kg": 475,
+    "rs_per_100g_protein": 190.0,
+    "bsr_grocery": null,
+    "bsr_leaf": 8,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "5K+",
+    "badge_floor": 5000,
+    "units_low": 5000,
+    "units_mid": 7000,
+    "units_high": 10000,
+    "units_basis": "badge only",
+    "revenue_mid": 3325000,
+    "stars": 4.2,
+    "reviews": 7176,
+    "search_pos": {
+     "high protein oats": 4
+    },
+    "best_pos": 4,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "Amazon Retail",
+    "price_change_pct": 0.0,
+    "bsr_change": null,
+    "review_velocity_per_day": 23.0,
+    "revenue_share_pct": 6.3
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 475.0,
     "mrp": 549.0,
@@ -487,39 +598,6 @@
     "reviews": 7153,
     "search_pos": {
      "protein oats": 5
-    },
-    "best_pos": 5,
-    "best_seller": false,
-    "amazons_choice": false,
-    "in_stock": true,
-    "seller": "Amazon Retail",
-    "price_change_pct": 0.0,
-    "bsr_change": null,
-    "review_velocity_per_day": 20.2,
-    "revenue_share_pct": 6.4
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 475.0,
-    "mrp": 549.0,
-    "discount_pct": 13.5,
-    "coupon": "Extra 10% off",
-    "price_per_kg": 475,
-    "rs_per_100g_protein": 190.0,
-    "bsr_grocery": null,
-    "bsr_leaf": 8,
-    "bsr_leaf_category": "Oatmeal",
-    "badge": "5K+",
-    "badge_floor": 5000,
-    "units_low": 5000,
-    "units_mid": 7000,
-    "units_high": 10000,
-    "units_basis": "badge only",
-    "revenue_mid": 3325000,
-    "stars": 4.2,
-    "reviews": 7133,
-    "search_pos": {
-     "high protein oats": 5
     },
     "best_pos": 5,
     "best_seller": false,
@@ -643,6 +721,35 @@
      "amazons_choice": false,
      "in_stock": true,
      "seller": "Amazon Retail"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 475.0,
+     "mrp": 549.0,
+     "discount_pct": 13.5,
+     "coupon": "",
+     "price_per_kg": 475,
+     "rs_per_100g_protein": 190.0,
+     "bsr_grocery": null,
+     "bsr_leaf": 8,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "5K+",
+     "badge_floor": 5000,
+     "units_low": 5000,
+     "units_mid": 7000,
+     "units_high": 10000,
+     "units_basis": "badge only",
+     "revenue_mid": 3325000,
+     "stars": 4.2,
+     "reviews": 7176,
+     "search_pos": {
+      "high protein oats": 4
+     },
+     "best_pos": 4,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": "Amazon Retail"
     }
    ],
    "signals": []
@@ -659,6 +766,39 @@
    "protein_source": "title (25g)",
    "url": "https://www.amazon.in/dp/B0GGHLBJL3",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 499.0,
+    "mrp": 559.0,
+    "discount_pct": 10.7,
+    "coupon": "Save 43%",
+    "price_per_kg": 499,
+    "rs_per_100g_protein": 199.6,
+    "bsr_grocery": 986,
+    "bsr_leaf": 9,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "4K+",
+    "badge_floor": 4000,
+    "units_low": 4000,
+    "units_mid": 4431,
+    "units_high": 7090,
+    "units_basis": "BSR curve",
+    "revenue_mid": 2211069,
+    "stars": 4.1,
+    "reviews": 471,
+    "search_pos": {
+     "high protein oats": 10
+    },
+    "best_pos": 10,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "Amazon Retail",
+    "price_change_pct": 0.0,
+    "bsr_change": 289,
+    "review_velocity_per_day": 4.0,
+    "revenue_share_pct": 4.2
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 499.0,
     "mrp": 559.0,
@@ -672,49 +812,16 @@
     "badge": "4K+",
     "badge_floor": 4000,
     "units_low": 4000,
-    "units_mid": 6249,
-    "units_high": 9998,
+    "units_mid": 6353,
+    "units_high": 10165,
     "units_basis": "BSR curve",
-    "revenue_mid": 3118251,
+    "revenue_mid": 3170147,
     "stars": 4.1,
     "reviews": 467,
     "search_pos": {
      "protein oats": 10
     },
     "best_pos": 10,
-    "best_seller": false,
-    "amazons_choice": false,
-    "in_stock": true,
-    "seller": "Amazon Retail",
-    "price_change_pct": 66.9,
-    "bsr_change": -1242,
-    "review_velocity_per_day": 3.0,
-    "revenue_share_pct": 6.0
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 299.0,
-    "mrp": 559.0,
-    "discount_pct": 46.5,
-    "coupon": "",
-    "price_per_kg": 299,
-    "rs_per_100g_protein": 119.6,
-    "bsr_grocery": 1939,
-    "bsr_leaf": 17,
-    "bsr_leaf_category": "Oatmeal",
-    "badge": "4K+",
-    "badge_floor": 4000,
-    "units_low": 4000,
-    "units_mid": 4400,
-    "units_high": 7040,
-    "units_basis": "BSR curve",
-    "revenue_mid": 1315600,
-    "stars": 4.1,
-    "reviews": 464,
-    "search_pos": {
-     "high protein oats": 4
-    },
-    "best_pos": 4,
     "best_seller": false,
     "amazons_choice": false,
     "in_stock": true,
@@ -822,14 +929,43 @@
      "badge": "4K+",
      "badge_floor": 4000,
      "units_low": 4000,
-     "units_mid": 6249,
-     "units_high": 9998,
+     "units_mid": 6353,
+     "units_high": 10165,
      "units_basis": "BSR curve",
-     "revenue_mid": 3118251,
+     "revenue_mid": 3170147,
      "stars": 4.1,
      "reviews": 467,
      "search_pos": {
       "protein oats": 10
+     },
+     "best_pos": 10,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": "Amazon Retail"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 499.0,
+     "mrp": 559.0,
+     "discount_pct": 10.7,
+     "coupon": "Save 43%",
+     "price_per_kg": 499,
+     "rs_per_100g_protein": 199.6,
+     "bsr_grocery": 986,
+     "bsr_leaf": 9,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "4K+",
+     "badge_floor": 4000,
+     "units_low": 4000,
+     "units_mid": 4431,
+     "units_high": 7090,
+     "units_basis": "BSR curve",
+     "revenue_mid": 2211069,
+     "stars": 4.1,
+     "reviews": 471,
+     "search_pos": {
+      "high protein oats": 10
      },
      "best_pos": 10,
      "best_seller": false,
@@ -848,7 +984,7 @@
     {
      "priority": 78,
      "tone": "watch",
-     "text": "Grocery rank up 64% since the last snapshot",
+     "text": "Grocery rank down 41% since the last snapshot",
      "so_what": "One-day rank moves are noisy; judged after 7 days."
     }
    ]
@@ -865,6 +1001,39 @@
    "protein_source": "title (28g)",
    "url": "https://www.amazon.in/dp/B0CZ44ZMK1",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 553.0,
+    "mrp": 649.0,
+    "discount_pct": 14.8,
+    "coupon": "Extra 10% off",
+    "price_per_kg": 737,
+    "rs_per_100g_protein": 263.3,
+    "bsr_grocery": 1086,
+    "bsr_leaf": 10,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "3K+",
+    "badge_floor": 3000,
+    "units_low": 3000,
+    "units_mid": 4008,
+    "units_high": 6413,
+    "units_basis": "BSR curve",
+    "revenue_mid": 2216424,
+    "stars": 4.1,
+    "reviews": 3954,
+    "search_pos": {
+     "protein oats": 3
+    },
+    "best_pos": 3,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "Amazon Retail",
+    "price_change_pct": 0.0,
+    "bsr_change": -101,
+    "review_velocity_per_day": 11.0,
+    "revenue_share_pct": 4.2
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 553.0,
     "mrp": 649.0,
@@ -878,49 +1047,16 @@
     "badge": "3K+",
     "badge_floor": 3000,
     "units_low": 3000,
-    "units_mid": 3584,
-    "units_high": 5734,
+    "units_mid": 3654,
+    "units_high": 5847,
     "units_basis": "BSR curve",
-    "revenue_mid": 1981952,
+    "revenue_mid": 2020662,
     "stars": 4.1,
     "reviews": 3943,
     "search_pos": {
      "protein oats": 3
     },
     "best_pos": 3,
-    "best_seller": false,
-    "amazons_choice": false,
-    "in_stock": true,
-    "seller": "Amazon Retail",
-    "price_change_pct": -6.1,
-    "bsr_change": 94,
-    "review_velocity_per_day": 12.1,
-    "revenue_share_pct": 3.8
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 589.0,
-    "mrp": 649.0,
-    "discount_pct": 9.2,
-    "coupon": "Extra 10% off",
-    "price_per_kg": 785,
-    "rs_per_100g_protein": 280.5,
-    "bsr_grocery": 1093,
-    "bsr_leaf": 9,
-    "bsr_leaf_category": "Oatmeal",
-    "badge": "3K+",
-    "badge_floor": 3000,
-    "units_low": 3000,
-    "units_mid": 3906,
-    "units_high": 6250,
-    "units_basis": "BSR curve",
-    "revenue_mid": 2300634,
-    "stars": 4.1,
-    "reviews": 3931,
-    "search_pos": {
-     "high protein oats": 9
-    },
-    "best_pos": 9,
     "best_seller": false,
     "amazons_choice": false,
     "in_stock": true,
@@ -941,10 +1077,10 @@
      "badge": "3K+",
      "badge_floor": 3000,
      "units_low": 3000,
-     "units_mid": 3903,
-     "units_high": 6244,
+     "units_mid": 3978,
+     "units_high": 6364,
      "units_basis": "BSR curve",
-     "revenue_mid": 2298867,
+     "revenue_mid": 2343042,
      "stars": 4.1,
      "reviews": 3919,
      "search_pos": {
@@ -970,10 +1106,10 @@
      "badge": "3K+",
      "badge_floor": 3000,
      "units_low": 3000,
-     "units_mid": 3906,
-     "units_high": 6250,
+     "units_mid": 3981,
+     "units_high": 6370,
      "units_basis": "BSR curve",
-     "revenue_mid": 2300634,
+     "revenue_mid": 2344809,
      "stars": 4.1,
      "reviews": 3926,
      "search_pos": {
@@ -999,10 +1135,10 @@
      "badge": "3K+",
      "badge_floor": 3000,
      "units_low": 3000,
-     "units_mid": 3906,
-     "units_high": 6250,
+     "units_mid": 3981,
+     "units_high": 6370,
      "units_basis": "BSR curve",
-     "revenue_mid": 2300634,
+     "revenue_mid": 2344809,
      "stars": 4.1,
      "reviews": 3931,
      "search_pos": {
@@ -1028,12 +1164,41 @@
      "badge": "3K+",
      "badge_floor": 3000,
      "units_low": 3000,
-     "units_mid": 3584,
-     "units_high": 5734,
+     "units_mid": 3654,
+     "units_high": 5847,
      "units_basis": "BSR curve",
-     "revenue_mid": 1981952,
+     "revenue_mid": 2020662,
      "stars": 4.1,
      "reviews": 3943,
+     "search_pos": {
+      "protein oats": 3
+     },
+     "best_pos": 3,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": "Amazon Retail"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 553.0,
+     "mrp": 649.0,
+     "discount_pct": 14.8,
+     "coupon": "Extra 10% off",
+     "price_per_kg": 737,
+     "rs_per_100g_protein": 263.3,
+     "bsr_grocery": 1086,
+     "bsr_leaf": 10,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "3K+",
+     "badge_floor": 3000,
+     "units_low": 3000,
+     "units_mid": 4008,
+     "units_high": 6413,
+     "units_basis": "BSR curve",
+     "revenue_mid": 2216424,
+     "stars": 4.1,
+     "reviews": 3954,
      "search_pos": {
       "protein oats": 3
      },
@@ -1054,7 +1219,7 @@
     {
      "priority": 58,
      "tone": "opp",
-     "text": "Premium: ₹263 per 100 g protein, 37% above median",
+     "text": "Premium: ₹263 per 100 g protein, 32% above median",
      "so_what": "Shoppers pay more for a stronger claim; check what it claims."
     }
    ]
@@ -1071,6 +1236,39 @@
    "protein_source": "title (26%)",
    "url": "https://www.amazon.in/dp/B0FPLDFD5R",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": null,
+    "mrp": 490.0,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": null,
+    "rs_per_100g_protein": null,
+    "bsr_grocery": 1339,
+    "bsr_leaf": 13,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "",
+    "badge_floor": null,
+    "units_low": 1935,
+    "units_mid": 3225,
+    "units_high": 5159,
+    "units_basis": "BSR curve",
+    "revenue_mid": 1106175,
+    "stars": 4.1,
+    "reviews": 796,
+    "search_pos": {
+     "high protein oats": 5
+    },
+    "best_pos": 5,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": false,
+    "seller": "",
+    "price_change_pct": null,
+    "bsr_change": -140,
+    "review_velocity_per_day": 4.0,
+    "revenue_share_pct": 2.1
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 343.0,
     "mrp": 490.0,
@@ -1094,39 +1292,6 @@
      "protein oats": 7
     },
     "best_pos": 7,
-    "best_seller": false,
-    "amazons_choice": true,
-    "in_stock": true,
-    "seller": "RK World Infocom Pvt Ltd",
-    "price_change_pct": 6.9,
-    "bsr_change": -43,
-    "review_velocity_per_day": 4.0,
-    "revenue_share_pct": 2.2
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 321.0,
-    "mrp": 490.0,
-    "discount_pct": 34.5,
-    "coupon": "",
-    "price_per_kg": 321,
-    "rs_per_100g_protein": 123.5,
-    "bsr_grocery": 1522,
-    "bsr_leaf": 16,
-    "bsr_leaf_category": "Oatmeal",
-    "badge": "3K+",
-    "badge_floor": 3000,
-    "units_low": 3000,
-    "units_mid": 3300,
-    "units_high": 5280,
-    "units_basis": "BSR curve",
-    "revenue_mid": 1059300,
-    "stars": 4.1,
-    "reviews": 788,
-    "search_pos": {
-     "high protein oats": 3
-    },
-    "best_pos": 3,
     "best_seller": false,
     "amazons_choice": true,
     "in_stock": true,
@@ -1248,14 +1413,43 @@
      "amazons_choice": true,
      "in_stock": true,
      "seller": "RK World Infocom Pvt Ltd"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": null,
+     "mrp": 490.0,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": null,
+     "rs_per_100g_protein": null,
+     "bsr_grocery": 1339,
+     "bsr_leaf": 13,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "",
+     "badge_floor": null,
+     "units_low": 1935,
+     "units_mid": 3225,
+     "units_high": 5159,
+     "units_basis": "BSR curve",
+     "revenue_mid": 1106175,
+     "stars": 4.1,
+     "reviews": 796,
+     "search_pos": {
+      "high protein oats": 5
+     },
+     "best_pos": 5,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": false,
+     "seller": ""
     }
    ],
    "signals": [
     {
-     "priority": 72,
-     "tone": "info",
-     "text": "Deepest discount in the top 10: 30% below MRP",
-     "so_what": "Its real price point is ₹343, not the ₹490 MRP; benchmark a launch against this."
+     "priority": 92,
+     "tone": "watch",
+     "text": "Out of stock in the latest snapshot",
+     "so_what": "Becomes an opening if it stays out for 3+ days."
     },
     {
      "priority": 70,
@@ -1277,6 +1471,39 @@
    "protein_source": "title (27%)",
    "url": "https://www.amazon.in/dp/B0FDKL45FN",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 520.0,
+    "mrp": 649.0,
+    "discount_pct": 19.9,
+    "coupon": "",
+    "price_per_kg": 520,
+    "rs_per_100g_protein": 192.6,
+    "bsr_grocery": 1410,
+    "bsr_leaf": 15,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "3K+",
+    "badge_floor": 3000,
+    "units_low": 3000,
+    "units_mid": 3300,
+    "units_high": 5280,
+    "units_basis": "BSR curve",
+    "revenue_mid": 1716000,
+    "stars": 4.3,
+    "reviews": 573,
+    "search_pos": {
+     "high protein oats": 12
+    },
+    "best_pos": 12,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "Amazon Retail",
+    "price_change_pct": 0.0,
+    "bsr_change": -91,
+    "review_velocity_per_day": 4.0,
+    "revenue_share_pct": 3.3
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 520.0,
     "mrp": 649.0,
@@ -1303,40 +1530,7 @@
     "best_seller": false,
     "amazons_choice": false,
     "in_stock": true,
-    "seller": "Amazon Retail",
-    "price_change_pct": 0.0,
-    "bsr_change": 43,
-    "review_velocity_per_day": 9.1,
-    "revenue_share_pct": 3.3
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 520.0,
-    "mrp": 1300.0,
-    "discount_pct": 60.0,
-    "coupon": "",
-    "price_per_kg": 520,
-    "rs_per_100g_protein": 192.6,
-    "bsr_grocery": 1458,
-    "bsr_leaf": 12,
-    "bsr_leaf_category": "Oatmeal",
-    "badge": "3K+",
-    "badge_floor": 3000,
-    "units_low": 3000,
-    "units_mid": 3300,
-    "units_high": 5280,
-    "units_basis": "BSR curve",
-    "revenue_mid": 1716000,
-    "stars": 4.2,
-    "reviews": 560,
-    "search_pos": {
-     "high protein oats": 11
-    },
-    "best_pos": 11,
-    "best_seller": false,
-    "amazons_choice": false,
-    "in_stock": true,
-    "seller": "Crazy Deals..."
+    "seller": "Amazon Retail"
    },
    "series": [
     {
@@ -1454,16 +1648,38 @@
      "amazons_choice": false,
      "in_stock": true,
      "seller": "Amazon Retail"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 520.0,
+     "mrp": 649.0,
+     "discount_pct": 19.9,
+     "coupon": "",
+     "price_per_kg": 520,
+     "rs_per_100g_protein": 192.6,
+     "bsr_grocery": 1410,
+     "bsr_leaf": 15,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "3K+",
+     "badge_floor": 3000,
+     "units_low": 3000,
+     "units_mid": 3300,
+     "units_high": 5280,
+     "units_basis": "BSR curve",
+     "revenue_mid": 1716000,
+     "stars": 4.3,
+     "reviews": 573,
+     "search_pos": {
+      "high protein oats": 12
+     },
+     "best_pos": 12,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": "Amazon Retail"
     }
    ],
-   "signals": [
-    {
-     "priority": 84,
-     "tone": "watch",
-     "text": "Buy Box moved to Amazon Retail",
-     "so_what": "A new seller controls the price; expect price moves."
-    }
-   ]
+   "signals": []
   },
   {
    "asin": "B0GWCX9YTL",
@@ -1477,6 +1693,39 @@
    "protein_source": "bullets say 26g 'per serving'; per-100g to verify on pack",
    "url": "https://www.amazon.in/dp/B0GWCX9YTL",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 619.0,
+    "mrp": 649.0,
+    "discount_pct": 4.6,
+    "coupon": "",
+    "price_per_kg": 619,
+    "rs_per_100g_protein": 238.1,
+    "bsr_grocery": 3293,
+    "bsr_leaf": 28,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "1K+",
+    "badge_floor": 1000,
+    "units_low": 1000,
+    "units_mid": 1266,
+    "units_high": 2026,
+    "units_basis": "BSR curve",
+    "revenue_mid": 783654,
+    "stars": 4.2,
+    "reviews": 235,
+    "search_pos": {
+     "high protein oats": 7
+    },
+    "best_pos": 7,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "Bright Lifecare Private Limited",
+    "price_change_pct": 0.0,
+    "bsr_change": null,
+    "review_velocity_per_day": 1.0,
+    "revenue_share_pct": 1.5
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 619.0,
     "mrp": 649.0,
@@ -1500,39 +1749,6 @@
      "protein oats": 4
     },
     "best_pos": 4,
-    "best_seller": false,
-    "amazons_choice": false,
-    "in_stock": true,
-    "seller": "Bright Lifecare Private Limited",
-    "price_change_pct": 0.0,
-    "bsr_change": null,
-    "review_velocity_per_day": 2.0,
-    "revenue_share_pct": 1.7
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 619.0,
-    "mrp": 649.0,
-    "discount_pct": 4.6,
-    "coupon": "",
-    "price_per_kg": 619,
-    "rs_per_100g_protein": 238.1,
-    "bsr_grocery": 3363,
-    "bsr_leaf": 28,
-    "bsr_leaf_category": "Oatmeal",
-    "badge": "1K+",
-    "badge_floor": 1000,
-    "units_low": 1000,
-    "units_mid": 1208,
-    "units_high": 1933,
-    "units_basis": "BSR curve",
-    "revenue_mid": 747752,
-    "stars": 4.2,
-    "reviews": 232,
-    "search_pos": {
-     "high protein oats": 8
-    },
-    "best_pos": 8,
     "best_seller": false,
     "amazons_choice": false,
     "in_stock": true,
@@ -1582,10 +1798,10 @@
      "badge": "1K+",
      "badge_floor": 1000,
      "units_low": 1000,
-     "units_mid": 1208,
-     "units_high": 1933,
+     "units_mid": 1239,
+     "units_high": 1982,
      "units_basis": "BSR curve",
-     "revenue_mid": 747752,
+     "revenue_mid": 766941,
      "stars": 4.2,
      "reviews": 232,
      "search_pos": {
@@ -1611,10 +1827,10 @@
      "badge": "1K+",
      "badge_floor": 1000,
      "units_low": 1000,
-     "units_mid": 1208,
-     "units_high": 1933,
+     "units_mid": 1239,
+     "units_high": 1982,
      "units_basis": "BSR curve",
-     "revenue_mid": 747752,
+     "revenue_mid": 766941,
      "stars": 4.2,
      "reviews": 232,
      "search_pos": {
@@ -1654,13 +1870,42 @@
      "amazons_choice": false,
      "in_stock": true,
      "seller": "Bright Lifecare Private Limited"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 619.0,
+     "mrp": 649.0,
+     "discount_pct": 4.6,
+     "coupon": "",
+     "price_per_kg": 619,
+     "rs_per_100g_protein": 238.1,
+     "bsr_grocery": 3293,
+     "bsr_leaf": 28,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "1K+",
+     "badge_floor": 1000,
+     "units_low": 1000,
+     "units_mid": 1266,
+     "units_high": 2026,
+     "units_basis": "BSR curve",
+     "revenue_mid": 783654,
+     "stars": 4.2,
+     "reviews": 235,
+     "search_pos": {
+      "high protein oats": 7
+     },
+     "best_pos": 7,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": "Bright Lifecare Private Limited"
     }
    ],
    "signals": [
     {
      "priority": 66,
      "tone": "opp",
-     "text": "Selling 1K+/month on only 234 reviews",
+     "text": "Selling 1K+/month on only 235 reviews",
      "so_what": "A newer listing winning fast; reviews are not the barrier to entry here."
     }
    ]
@@ -1677,6 +1922,39 @@
    "protein_source": "title (26g)",
    "url": "https://www.amazon.in/dp/B0G5YYJDBT",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": null,
+    "mrp": null,
+    "discount_pct": null,
+    "coupon": "",
+    "price_per_kg": null,
+    "rs_per_100g_protein": null,
+    "bsr_grocery": 3198,
+    "bsr_leaf": 27,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "",
+    "badge_floor": null,
+    "units_low": 783,
+    "units_mid": 1305,
+    "units_high": 2089,
+    "units_basis": "BSR curve",
+    "revenue_mid": 495900,
+    "stars": 4.2,
+    "reviews": 570,
+    "search_pos": {
+     "high protein oats": 21
+    },
+    "best_pos": 21,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": false,
+    "seller": "",
+    "price_change_pct": null,
+    "bsr_change": -76,
+    "review_velocity_per_day": 4.0,
+    "revenue_share_pct": 0.9
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": null,
     "mrp": null,
@@ -1689,48 +1967,15 @@
     "bsr_leaf_category": "Oatmeal",
     "badge": "",
     "badge_floor": null,
-    "units_low": 745,
-    "units_mid": 1242,
-    "units_high": 1988,
+    "units_low": 764,
+    "units_mid": 1274,
+    "units_high": 2038,
     "units_basis": "BSR curve",
-    "revenue_mid": 471960,
+    "revenue_mid": 484120,
     "stars": 4.2,
     "reviews": 566,
     "search_pos": {},
     "best_pos": null,
-    "best_seller": false,
-    "amazons_choice": false,
-    "in_stock": false,
-    "seller": "",
-    "price_change_pct": null,
-    "bsr_change": 84,
-    "review_velocity_per_day": 2.0,
-    "revenue_share_pct": 0.9
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": null,
-    "mrp": null,
-    "discount_pct": null,
-    "coupon": "",
-    "price_per_kg": null,
-    "rs_per_100g_protein": null,
-    "bsr_grocery": 3190,
-    "bsr_leaf": 27,
-    "bsr_leaf_category": "Oatmeal",
-    "badge": "",
-    "badge_floor": null,
-    "units_low": 766,
-    "units_mid": 1277,
-    "units_high": 2042,
-    "units_basis": "BSR curve",
-    "revenue_mid": 485260,
-    "stars": 4.2,
-    "reviews": 564,
-    "search_pos": {
-     "protein oats": 21
-    },
-    "best_pos": 21,
     "best_seller": false,
     "amazons_choice": false,
     "in_stock": false,
@@ -1751,10 +1996,10 @@
      "badge": "1K+",
      "badge_floor": 1000,
      "units_low": 1000,
-     "units_mid": 1272,
-     "units_high": 2036,
+     "units_mid": 1305,
+     "units_high": 2087,
      "units_basis": "BSR curve",
-     "revenue_mid": 483360,
+     "revenue_mid": 495900,
      "stars": 4.2,
      "reviews": 564,
      "search_pos": {
@@ -1779,11 +2024,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "",
      "badge_floor": null,
-     "units_low": 766,
-     "units_mid": 1277,
-     "units_high": 2042,
+     "units_low": 785,
+     "units_mid": 1309,
+     "units_high": 2094,
      "units_basis": "BSR curve",
-     "revenue_mid": 485260,
+     "revenue_mid": 497420,
      "stars": 4.2,
      "reviews": 564,
      "search_pos": {},
@@ -1806,11 +2051,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "",
      "badge_floor": null,
-     "units_low": 766,
-     "units_mid": 1277,
-     "units_high": 2042,
+     "units_low": 785,
+     "units_mid": 1309,
+     "units_high": 2094,
      "units_basis": "BSR curve",
-     "revenue_mid": 485260,
+     "revenue_mid": 497420,
      "stars": 4.2,
      "reviews": 564,
      "search_pos": {
@@ -1835,15 +2080,44 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "",
      "badge_floor": null,
-     "units_low": 745,
-     "units_mid": 1242,
-     "units_high": 1988,
+     "units_low": 764,
+     "units_mid": 1274,
+     "units_high": 2038,
      "units_basis": "BSR curve",
-     "revenue_mid": 471960,
+     "revenue_mid": 484120,
      "stars": 4.2,
      "reviews": 566,
      "search_pos": {},
      "best_pos": null,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": false,
+     "seller": ""
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": null,
+     "mrp": null,
+     "discount_pct": null,
+     "coupon": "",
+     "price_per_kg": null,
+     "rs_per_100g_protein": null,
+     "bsr_grocery": 3198,
+     "bsr_leaf": 27,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "",
+     "badge_floor": null,
+     "units_low": 783,
+     "units_mid": 1305,
+     "units_high": 2089,
+     "units_basis": "BSR curve",
+     "revenue_mid": 495900,
+     "stars": 4.2,
+     "reviews": 570,
+     "search_pos": {
+      "high protein oats": 21
+     },
+     "best_pos": 21,
      "best_seller": false,
      "amazons_choice": false,
      "in_stock": false,
@@ -1877,6 +2151,39 @@
    "protein_source": "title (27g)",
    "url": "https://www.amazon.in/dp/B0GF9GQVL5",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 499.0,
+    "mrp": 649.0,
+    "discount_pct": 23.1,
+    "coupon": "You pay ₹484.03",
+    "price_per_kg": 554,
+    "rs_per_100g_protein": 205.3,
+    "bsr_grocery": 3175,
+    "bsr_leaf": 4,
+    "bsr_leaf_category": "Porridge",
+    "badge": "1K+",
+    "badge_floor": 1000,
+    "units_low": 1000,
+    "units_mid": 1315,
+    "units_high": 2104,
+    "units_basis": "BSR curve",
+    "revenue_mid": 656185,
+    "stars": 4.4,
+    "reviews": 117,
+    "search_pos": {
+     "high protein oats": 13
+    },
+    "best_pos": 13,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "RK World Infocom Pvt Ltd",
+    "price_change_pct": 0.0,
+    "bsr_change": -349,
+    "review_velocity_per_day": 2.0,
+    "revenue_share_pct": 1.2
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 499.0,
     "mrp": 649.0,
@@ -1890,49 +2197,16 @@
     "badge": "1K+",
     "badge_floor": 1000,
     "units_low": 1000,
-    "units_mid": 1150,
-    "units_high": 1841,
+    "units_mid": 1180,
+    "units_high": 1888,
     "units_basis": "BSR curve",
-    "revenue_mid": 573850,
+    "revenue_mid": 588820,
     "stars": 4.4,
     "reviews": 115,
     "search_pos": {
      "high protein oats": 11
     },
     "best_pos": 11,
-    "best_seller": false,
-    "amazons_choice": false,
-    "in_stock": true,
-    "seller": "RK World Infocom Pvt Ltd",
-    "price_change_pct": 0.0,
-    "bsr_change": -38,
-    "review_velocity_per_day": 2.0,
-    "revenue_share_pct": 1.1
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 499.0,
-    "mrp": 649.0,
-    "discount_pct": 23.1,
-    "coupon": "You pay ₹484.03",
-    "price_per_kg": 554,
-    "rs_per_100g_protein": 205.3,
-    "bsr_grocery": 3562,
-    "bsr_leaf": 4,
-    "bsr_leaf_category": "Porridge",
-    "badge": "1K+",
-    "badge_floor": 1000,
-    "units_low": 1000,
-    "units_mid": 1138,
-    "units_high": 1820,
-    "units_basis": "BSR curve",
-    "revenue_mid": 567862,
-    "stars": 4.3,
-    "reviews": 113,
-    "search_pos": {
-     "protein oats": 8
-    },
-    "best_pos": 8,
     "best_seller": false,
     "amazons_choice": false,
     "in_stock": true,
@@ -1953,10 +2227,10 @@
      "badge": "1K+",
      "badge_floor": 1000,
      "units_low": 1000,
-     "units_mid": 1138,
-     "units_high": 1820,
+     "units_mid": 1167,
+     "units_high": 1867,
      "units_basis": "BSR curve",
-     "revenue_mid": 567862,
+     "revenue_mid": 582333,
      "stars": 4.3,
      "reviews": 113,
      "search_pos": {
@@ -2011,10 +2285,10 @@
      "badge": "1K+",
      "badge_floor": 1000,
      "units_low": 1000,
-     "units_mid": 1138,
-     "units_high": 1820,
+     "units_mid": 1167,
+     "units_high": 1867,
      "units_basis": "BSR curve",
-     "revenue_mid": 567862,
+     "revenue_mid": 582333,
      "stars": 4.3,
      "reviews": 113,
      "search_pos": {
@@ -2040,10 +2314,10 @@
      "badge": "1K+",
      "badge_floor": 1000,
      "units_low": 1000,
-     "units_mid": 1150,
-     "units_high": 1841,
+     "units_mid": 1180,
+     "units_high": 1888,
      "units_basis": "BSR curve",
-     "revenue_mid": 573850,
+     "revenue_mid": 588820,
      "stars": 4.4,
      "reviews": 115,
      "search_pos": {
@@ -2054,13 +2328,42 @@
      "amazons_choice": false,
      "in_stock": true,
      "seller": "RK World Infocom Pvt Ltd"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 499.0,
+     "mrp": 649.0,
+     "discount_pct": 23.1,
+     "coupon": "You pay ₹484.03",
+     "price_per_kg": 554,
+     "rs_per_100g_protein": 205.3,
+     "bsr_grocery": 3175,
+     "bsr_leaf": 4,
+     "bsr_leaf_category": "Porridge",
+     "badge": "1K+",
+     "badge_floor": 1000,
+     "units_low": 1000,
+     "units_mid": 1315,
+     "units_high": 2104,
+     "units_basis": "BSR curve",
+     "revenue_mid": 656185,
+     "stars": 4.4,
+     "reviews": 117,
+     "search_pos": {
+      "high protein oats": 13
+     },
+     "best_pos": 13,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": "RK World Infocom Pvt Ltd"
     }
    ],
    "signals": [
     {
      "priority": 66,
      "tone": "opp",
-     "text": "Selling 1K+/month on only 115 reviews",
+     "text": "Selling 1K+/month on only 117 reviews",
      "so_what": "A newer listing winning fast; reviews are not the barrier to entry here."
     }
    ]
@@ -2077,6 +2380,38 @@
    "protein_source": "title (28g)",
    "url": "https://www.amazon.in/dp/B0HDVHXDGB",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 610.0,
+    "mrp": 610.0,
+    "discount_pct": 0.0,
+    "coupon": "",
+    "price_per_kg": 610,
+    "rs_per_100g_protein": 217.9,
+    "bsr_grocery": 3866,
+    "bsr_leaf": 104,
+    "bsr_leaf_category": "Breakfast Cereal",
+    "badge": "1K+",
+    "badge_floor": 1000,
+    "units_low": 1000,
+    "units_mid": 1100,
+    "units_high": 1760,
+    "units_basis": "BSR curve",
+    "revenue_mid": 671000,
+    "stars": 4.2,
+    "reviews": 102,
+    "search_pos": {
+     "protein oats": 23
+    },
+    "best_pos": 23,
+    "best_seller": false,
+    "amazons_choice": true,
+    "in_stock": true,
+    "seller": "Parth general stores",
+    "price_change_pct": 1.8,
+    "bsr_change": -176,
+    "review_velocity_per_day": 0.0
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 599.0,
     "mrp": 610.0,
@@ -2103,39 +2438,7 @@
     "best_seller": false,
     "amazons_choice": true,
     "in_stock": true,
-    "seller": "Amazon Retail",
-    "price_change_pct": -1.8,
-    "bsr_change": -16,
-    "review_velocity_per_day": 1.0
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 610.0,
-    "mrp": null,
-    "discount_pct": null,
-    "coupon": "",
-    "price_per_kg": 610,
-    "rs_per_100g_protein": 217.9,
-    "bsr_grocery": 4058,
-    "bsr_leaf": 107,
-    "bsr_leaf_category": "Breakfast Cereal",
-    "badge": "1K+",
-    "badge_floor": 1000,
-    "units_low": 1000,
-    "units_mid": 1100,
-    "units_high": 1760,
-    "units_basis": "BSR curve",
-    "revenue_mid": 671000,
-    "stars": 4.1,
-    "reviews": 101,
-    "search_pos": {
-     "high protein oats": 26
-    },
-    "best_pos": 26,
-    "best_seller": false,
-    "amazons_choice": true,
-    "in_stock": true,
-    "seller": "Parth general stores"
+    "seller": "Amazon Retail"
    },
    "series": [
     {
@@ -2253,13 +2556,42 @@
      "amazons_choice": true,
      "in_stock": true,
      "seller": "Amazon Retail"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 610.0,
+     "mrp": 610.0,
+     "discount_pct": 0.0,
+     "coupon": "",
+     "price_per_kg": 610,
+     "rs_per_100g_protein": 217.9,
+     "bsr_grocery": 3866,
+     "bsr_leaf": 104,
+     "bsr_leaf_category": "Breakfast Cereal",
+     "badge": "1K+",
+     "badge_floor": 1000,
+     "units_low": 1000,
+     "units_mid": 1100,
+     "units_high": 1760,
+     "units_basis": "BSR curve",
+     "revenue_mid": 671000,
+     "stars": 4.2,
+     "reviews": 102,
+     "search_pos": {
+      "protein oats": 23
+     },
+     "best_pos": 23,
+     "best_seller": false,
+     "amazons_choice": true,
+     "in_stock": true,
+     "seller": "Parth general stores"
     }
    ],
    "signals": [
     {
      "priority": 84,
      "tone": "watch",
-     "text": "Buy Box moved to Amazon Retail",
+     "text": "Buy Box moved to Parth general stores",
      "so_what": "A new seller controls the price; expect price moves."
     },
     {
@@ -2282,6 +2614,38 @@
    "protein_source": "not stated in title; verify on pack",
    "url": "https://www.amazon.in/dp/B0CGDW2SFS",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 466.0,
+    "mrp": 489.0,
+    "discount_pct": 4.7,
+    "coupon": "",
+    "price_per_kg": 466,
+    "rs_per_100g_protein": null,
+    "bsr_grocery": 2374,
+    "bsr_leaf": 20,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "1K+",
+    "badge_floor": 1000,
+    "units_low": 1067,
+    "units_mid": 1779,
+    "units_high": 2846,
+    "units_basis": "BSR curve",
+    "revenue_mid": 829014,
+    "stars": 4.2,
+    "reviews": 432,
+    "search_pos": {
+     "high protein oats": 17
+    },
+    "best_pos": 17,
+    "best_seller": false,
+    "amazons_choice": true,
+    "in_stock": true,
+    "seller": "Bright Lifecare Private Limited",
+    "price_change_pct": 0.0,
+    "bsr_change": -122,
+    "review_velocity_per_day": 1.0
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": 466.0,
     "mrp": 489.0,
@@ -2294,49 +2658,17 @@
     "bsr_leaf_category": "Oatmeal",
     "badge": "1K+",
     "badge_floor": 1000,
-    "units_low": 1000,
-    "units_mid": 1649,
-    "units_high": 2639,
+    "units_low": 1013,
+    "units_mid": 1689,
+    "units_high": 2702,
     "units_basis": "BSR curve",
-    "revenue_mid": 768434,
+    "revenue_mid": 787074,
     "stars": 4.1,
     "reviews": 431,
     "search_pos": {
      "protein oats": 12
     },
     "best_pos": 12,
-    "best_seller": false,
-    "amazons_choice": true,
-    "in_stock": true,
-    "seller": "Bright Lifecare Private Limited",
-    "price_change_pct": 0.0,
-    "bsr_change": 218,
-    "review_velocity_per_day": 0.0
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 466.0,
-    "mrp": 489.0,
-    "discount_pct": 4.7,
-    "coupon": "",
-    "price_per_kg": 466,
-    "rs_per_100g_protein": null,
-    "bsr_grocery": 2278,
-    "bsr_leaf": 20,
-    "bsr_leaf_category": "Oatmeal",
-    "badge": "900+",
-    "badge_floor": 900,
-    "units_low": 1089,
-    "units_mid": 1814,
-    "units_high": 2903,
-    "units_basis": "BSR curve",
-    "revenue_mid": 845324,
-    "stars": 4.1,
-    "reviews": 431,
-    "search_pos": {
-     "high protein oats": 19
-    },
-    "best_pos": 19,
     "best_seller": false,
     "amazons_choice": true,
     "in_stock": true,
@@ -2356,11 +2688,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "900+",
      "badge_floor": 900,
-     "units_low": 1088,
-     "units_mid": 1814,
-     "units_high": 2902,
+     "units_low": 1114,
+     "units_mid": 1856,
+     "units_high": 2969,
      "units_basis": "BSR curve",
-     "revenue_mid": 845324,
+     "revenue_mid": 864896,
      "stars": 4.1,
      "reviews": 429,
      "search_pos": {
@@ -2385,11 +2717,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "900+",
      "badge_floor": 900,
-     "units_low": 1089,
-     "units_mid": 1814,
-     "units_high": 2903,
+     "units_low": 1114,
+     "units_mid": 1857,
+     "units_high": 2971,
      "units_basis": "BSR curve",
-     "revenue_mid": 845324,
+     "revenue_mid": 865362,
      "stars": 4.1,
      "reviews": 431,
      "search_pos": {
@@ -2414,11 +2746,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "900+",
      "badge_floor": 900,
-     "units_low": 1089,
-     "units_mid": 1814,
-     "units_high": 2903,
+     "units_low": 1114,
+     "units_mid": 1857,
+     "units_high": 2971,
      "units_basis": "BSR curve",
-     "revenue_mid": 845324,
+     "revenue_mid": 865362,
      "stars": 4.1,
      "reviews": 431,
      "search_pos": {
@@ -2443,17 +2775,46 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "1K+",
      "badge_floor": 1000,
-     "units_low": 1000,
-     "units_mid": 1649,
-     "units_high": 2639,
+     "units_low": 1013,
+     "units_mid": 1689,
+     "units_high": 2702,
      "units_basis": "BSR curve",
-     "revenue_mid": 768434,
+     "revenue_mid": 787074,
      "stars": 4.1,
      "reviews": 431,
      "search_pos": {
       "protein oats": 12
      },
      "best_pos": 12,
+     "best_seller": false,
+     "amazons_choice": true,
+     "in_stock": true,
+     "seller": "Bright Lifecare Private Limited"
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 466.0,
+     "mrp": 489.0,
+     "discount_pct": 4.7,
+     "coupon": "",
+     "price_per_kg": 466,
+     "rs_per_100g_protein": null,
+     "bsr_grocery": 2374,
+     "bsr_leaf": 20,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "1K+",
+     "badge_floor": 1000,
+     "units_low": 1067,
+     "units_mid": 1779,
+     "units_high": 2846,
+     "units_basis": "BSR curve",
+     "revenue_mid": 829014,
+     "stars": 4.2,
+     "reviews": 432,
+     "search_pos": {
+      "high protein oats": 17
+     },
+     "best_pos": 17,
      "best_seller": false,
      "amazons_choice": true,
      "in_stock": true,
@@ -2474,6 +2835,38 @@
    "protein_source": "title (26%)",
    "url": "https://www.amazon.in/dp/B0FPLHX4LB",
    "latest": {
+    "run_id": "2026-12-23T07:21",
+    "price": 384.0,
+    "mrp": 490.0,
+    "discount_pct": 21.6,
+    "coupon": "",
+    "price_per_kg": 384,
+    "rs_per_100g_protein": 147.7,
+    "bsr_grocery": 3955,
+    "bsr_leaf": 32,
+    "bsr_leaf_category": "Oatmeal",
+    "badge": "2K+",
+    "badge_floor": 2000,
+    "units_low": 2000,
+    "units_mid": 2200,
+    "units_high": 3520,
+    "units_basis": "BSR curve",
+    "revenue_mid": 844800,
+    "stars": 4.0,
+    "reviews": 754,
+    "search_pos": {
+     "high protein oats": 16
+    },
+    "best_pos": 16,
+    "best_seller": false,
+    "amazons_choice": false,
+    "in_stock": true,
+    "seller": "",
+    "price_change_pct": null,
+    "bsr_change": -311,
+    "review_velocity_per_day": 5.0
+   },
+   "prev": {
     "run_id": "2026-12-22T07:22",
     "price": null,
     "mrp": 490.0,
@@ -2486,11 +2879,11 @@
     "bsr_leaf_category": "Oatmeal",
     "badge": "",
     "badge_floor": null,
-    "units_low": 565,
-    "units_mid": 942,
-    "units_high": 1508,
+    "units_low": 581,
+    "units_mid": 968,
+    "units_high": 1548,
     "units_basis": "BSR curve",
-    "revenue_mid": 361728,
+    "revenue_mid": 371712,
     "stars": 4.0,
     "reviews": 749,
     "search_pos": {
@@ -2500,39 +2893,7 @@
     "best_seller": false,
     "amazons_choice": false,
     "in_stock": false,
-    "seller": "",
-    "price_change_pct": null,
-    "bsr_change": 380,
-    "review_velocity_per_day": 4.0
-   },
-   "prev": {
-    "run_id": "2026-12-21T07:37",
-    "price": 384.0,
-    "mrp": 490.0,
-    "discount_pct": 21.6,
-    "coupon": "",
-    "price_per_kg": 384,
-    "rs_per_100g_protein": 147.7,
-    "bsr_grocery": 3886,
-    "bsr_leaf": 31,
-    "bsr_leaf_category": "Oatmeal",
-    "badge": "2K+",
-    "badge_floor": 2000,
-    "units_low": 2000,
-    "units_mid": 2200,
-    "units_high": 3520,
-    "units_basis": "BSR curve",
-    "revenue_mid": 844800,
-    "stars": 4.0,
-    "reviews": 745,
-    "search_pos": {
-     "high protein oats": 16
-    },
-    "best_pos": 16,
-    "best_seller": false,
-    "amazons_choice": false,
-    "in_stock": true,
-    "seller": "RK World Infocom Pvt Ltd"
+    "seller": ""
    },
    "series": [
     {
@@ -2577,11 +2938,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "",
      "badge_floor": null,
-     "units_low": 623,
-     "units_mid": 1039,
-     "units_high": 1662,
+     "units_low": 640,
+     "units_mid": 1066,
+     "units_high": 1706,
      "units_basis": "BSR curve",
-     "revenue_mid": 398976,
+     "revenue_mid": 409344,
      "stars": 4.0,
      "reviews": 745,
      "search_pos": {
@@ -2635,11 +2996,11 @@
      "bsr_leaf_category": "Oatmeal",
      "badge": "",
      "badge_floor": null,
-     "units_low": 565,
-     "units_mid": 942,
-     "units_high": 1508,
+     "units_low": 581,
+     "units_mid": 968,
+     "units_high": 1548,
      "units_basis": "BSR curve",
-     "revenue_mid": 361728,
+     "revenue_mid": 371712,
      "stars": 4.0,
      "reviews": 749,
      "search_pos": {
@@ -2650,39 +3011,47 @@
      "amazons_choice": false,
      "in_stock": false,
      "seller": ""
+    },
+    {
+     "run_id": "2026-12-23T07:21",
+     "price": 384.0,
+     "mrp": 490.0,
+     "discount_pct": 21.6,
+     "coupon": "",
+     "price_per_kg": 384,
+     "rs_per_100g_protein": 147.7,
+     "bsr_grocery": 3955,
+     "bsr_leaf": 32,
+     "bsr_leaf_category": "Oatmeal",
+     "badge": "2K+",
+     "badge_floor": 2000,
+     "units_low": 2000,
+     "units_mid": 2200,
+     "units_high": 3520,
+     "units_basis": "BSR curve",
+     "revenue_mid": 844800,
+     "stars": 4.0,
+     "reviews": 754,
+     "search_pos": {
+      "high protein oats": 16
+     },
+     "best_pos": 16,
+     "best_seller": false,
+     "amazons_choice": false,
+     "in_stock": true,
+     "seller": ""
     }
    ],
-   "signals": [
-    {
-     "priority": 92,
-     "tone": "watch",
-     "text": "Out of stock in the latest snapshot",
-     "so_what": "Becomes an opening if it stays out for 3+ days."
-    }
-   ]
+   "signals": []
   }
  ],
  "alerts": [
   {
-   "level": "warning",
-   "type": "Price move",
-   "asin": "B0GGHLBJL3",
-   "label": "Saffola 25g High Protein Chocolate",
-   "text": "Price raised 67% to ₹499 (was ₹299)"
-  },
-  {
-   "level": "info",
-   "type": "Rank jump",
-   "asin": "B0GGHLBJL3",
-   "label": "Saffola 25g High Protein Chocolate",
-   "text": "Grocery BSR improved 64% (#1,939 to #697)"
-  },
-  {
-   "level": "warning",
-   "type": "Buy Box change",
-   "asin": "B0FDKL45FN",
-   "label": "Alpino 27% Dark Chocolate",
-   "text": "Buy Box seller changed: Crazy Deals... to Amazon Retail"
+   "level": "critical",
+   "type": "Out of stock",
+   "asin": "B0FPLDFD5R",
+   "label": "Yogabar 26% Fruits, Nuts & Seeds",
+   "text": "Listing shows out of stock"
   },
   {
    "level": "critical",
@@ -2696,53 +3065,59 @@
    "type": "Buy Box change",
    "asin": "B0HDVHXDGB",
    "label": "True Elements 28g Dark Chocolate",
-   "text": "Buy Box seller changed: Parth general stores to Amazon Retail"
-  },
-  {
-   "level": "critical",
-   "type": "Out of stock",
-   "asin": "B0FPLHX4LB",
-   "label": "Yogabar 26% Kesar Pista Kulfi",
-   "text": "Listing shows out of stock"
+   "text": "Buy Box seller changed: Amazon Retail to Parth general stores"
   }
  ],
  "watchlist": [
   {
+   "asin": "B0G2RDQLXB",
+   "title": "Doctors Choice 28g High Protein Oats - 2Kg | Dark Chocoberry Flavor Oats | Made with Natural Chocolate & No Artificial Flavour | No Refined Sugar | Gluten Free | High Fiber Healthy Breakfast Oats",
+   "price": 1224.0,
+   "stars": 4.1,
+   "reviews": 3954.0,
+   "badge": "4K+",
+   "badge_floor": 4000,
+   "positions": {
+    "high protein oats": 8
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0FYD581QN",
+   "title": "Yogabar 26% High Protein Oats 1kg, Pack of 3 , Dark Chocolate - Breakfast Cereal with Wholegrains, 26% Protein & No added sugar - Oats High Protein for Gym - Premium Protein Blend with Whey Protein Powder - with Goodness of Chia, Sunflower & Pumpkin Seeds & Probiotics for Absorption",
+   "price": 1099.0,
+   "stars": 4.2,
+   "reviews": 3608.0,
+   "badge": "3K+",
+   "badge_floor": 3000,
+   "positions": {
+    "protein oats": 2
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0GGJ2TH8Z",
+   "title": "Saffola 25g High Protein Oats | 14g Fibre | 400g | No Refined Sugar | With Almonds, Raisin, Pumpkin and Chia Seeds | Rolled Oats for Weight management & Muscle gain | Chocolate flavour",
+   "price": 149.0,
+   "stars": 4.1,
+   "reviews": 471.0,
+   "badge": "1K+",
+   "badge_floor": 1000,
+   "positions": {
+    "high protein oats": 9
+   },
+   "challenger": false
+  },
+  {
    "asin": "B0FPLPJ8BH",
    "title": "Yogabar 26% High Protein Oats 1kg , Filter Kappi - Breakfast Cereal with Wholegrains, 26% Protein & No added sugar - Oats High Protein for Gym - Premium Protein Blend with Whey Protein Powder - with Goodness of Chia, Sunflower & Pumpkin Seeds & Probiotics for Absorption",
    "price": 399.0,
-   "stars": 3.9,
-   "reviews": 183.0,
+   "stars": 4.0,
+   "reviews": 186.0,
    "badge": "1K+",
    "badge_floor": 1000,
    "positions": {
-    "high protein oats": 14
-   },
-   "challenger": false
-  },
-  {
-   "asin": "B0G2WZNF6H",
-   "title": "Pintola 26g High Protein Masala Oats 400g, Magic Masala, Breakfast Cereal with High Fiber & Veggies, No Palm Oil, No Preservatives, 5 min Healthy Snack, Helps Manage Weight, Gym Endurance & Gut Friendly",
-   "price": 215.0,
-   "stars": 4.2,
-   "reviews": 566.0,
-   "badge": "1K+",
-   "badge_floor": 1000,
-   "positions": {
-    "protein oats": 16
-   },
-   "challenger": false
-  },
-  {
-   "asin": "B0FXMKDDM4",
-   "title": "Yogabar 26% High Protein Oats (Variety Pack of 2) | Dark Chocolate, Fruits Nuts and Seeds| 26 g Protein per 100g & No added sugar | With Probiotics for Absorption | For Gym | Premium Protein Blend - Whey Powder | Goodness of Chia, Sunflower & Pumpkin Seeds",
-   "price": 755.0,
-   "stars": 4.3,
-   "reviews": 194.0,
-   "badge": "900+",
-   "badge_floor": 900,
-   "positions": {
-    "protein oats": 23
+    "protein oats": 11
    },
    "challenger": false
   },
@@ -2751,11 +3126,24 @@
    "title": "Sundrop Heart 27g High Protein Dark Chocolate Oats, 500g | Zero Added Sugar | Added Whey Protein with Almonds, Raisins, Pumpkin, Sunflower & Chia Seeds | Rolled Oats | High Fibre Breakfast Cereal",
    "price": 199.0,
    "stars": 3.8,
-   "reviews": 103.0,
-   "badge": "700+",
-   "badge_floor": 700,
+   "reviews": 104.0,
+   "badge": "800+",
+   "badge_floor": 800,
    "positions": {
-    "protein oats": 17
+    "high protein oats": 15
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0FXMKDDM4",
+   "title": "Yogabar 26% High Protein Oats (Variety Pack of 2) | Dark Chocolate, Fruits Nuts and Seeds| 26 g Protein per 100g & No added sugar | With Probiotics for Absorption | For Gym | Premium Protein Blend - Whey Powder | Goodness of Chia, Sunflower & Pumpkin Seeds",
+   "price": 714.41,
+   "stars": 4.3,
+   "reviews": 194.0,
+   "badge": "800+",
+   "badge_floor": 800,
+   "positions": {
+    "high protein oats": 18
    },
    "challenger": false
   },
@@ -2768,20 +3156,7 @@
    "badge": "700+",
    "badge_floor": 700,
    "positions": {
-    "protein oats": 22
-   },
-   "challenger": false
-  },
-  {
-   "asin": "B0HGQS1PD6",
-   "title": "Saffola 21g High Protein Oats | 1kg | High fibre | Instant rolled oats | Soft & Creamy",
-   "price": 299.0,
-   "stars": 4.5,
-   "reviews": 8.0,
-   "badge": "700+",
-   "badge_floor": 700,
-   "positions": {
-    "high protein oats": 22
+    "high protein oats": 24
    },
    "challenger": false
   },
@@ -2794,20 +3169,7 @@
    "badge": "700+",
    "badge_floor": 700,
    "positions": {
-    "high protein oats": 23
-   },
-   "challenger": false
-  },
-  {
-   "asin": "B0GPRMQTL5",
-   "title": "Yu High Protein Plain Rolled Oats - 25g Protein - No Sugar - Packed With Seeds (Pumpkin, Flax, Sunflower and Chia) - Perfect for Weight Loss - Gluten Free Breakfast Cereals - 400 g",
-   "price": null,
-   "stars": 3.5,
-   "reviews": 9.0,
-   "badge": "700+",
-   "badge_floor": 700,
-   "positions": {
-    "high protein oats": 29
+    "high protein oats": 30
    },
    "challenger": false
   },
@@ -2820,104 +3182,103 @@
    "badge": "500+",
    "badge_floor": 500,
    "positions": {
-    "protein oats": 20
+    "protein oats": 18
    },
    "challenger": false
   },
   {
    "asin": "B0FDKK2BY9",
    "title": "ALPINO 24% High Protein Super Oats Classic Coffee 1kg – Rolled Oats, Natural Peanut Butter, Coffee Extract, Jaggery Powder – 24g Protein, Source of Dietary Fibre & Healthy Fats, No Refined Sugar & Salt",
-   "price": 506.0,
+   "price": 512.0,
    "stars": 4.2,
-   "reviews": 261.0,
+   "reviews": 262.0,
    "badge": "500+",
    "badge_floor": 500,
-   "positions": {
-    "protein oats": 29
-   },
-   "challenger": false
-  },
-  {
-   "asin": "B0HN2DD66W",
-   "title": "Yogabar 20% High Protein Oats 1 Kg | Unflavoured | No added sugar |Breakfast Cereal with Wholegrains",
-   "price": 224.1,
-   "stars": null,
-   "reviews": null,
-   "badge": "400+",
-   "badge_floor": 400,
-   "positions": {
-    "protein oats": 13
-   },
-   "challenger": false
-  },
-  {
-   "asin": "B0H1X3KZLD",
-   "title": "Alpino High Protein Oats Dark Chocolate Flavour 400 g | 27 g Protein per 100 g | High in Fibre | Sweetened with Jaggery | Whole Grain Quick Oats with Nuts, Seeds & Raisins | Breakfast Cereal",
-   "price": 248.0,
-   "stars": 4.2,
-   "reviews": 569.0,
-   "badge": "300+",
-   "badge_floor": 300,
-   "positions": {
-    "high protein oats": 21
-   },
-   "challenger": false
-  },
-  {
-   "asin": "B0GX5NVTBT",
-   "title": "MuscleBlaze High Protein Oats, Blue Tokai Cafe Mocha, 400g | 26g Protein | Breakfast Cereals for Weight Management",
-   "price": 286.0,
-   "stars": 4.1,
-   "reviews": 120.0,
-   "badge": "100+",
-   "badge_floor": 100,
-   "positions": {
-    "protein oats": 25
-   },
-   "challenger": false
-  },
-  {
-   "asin": "B0HGFPXS2K",
-   "title": "MuscleBlaze High Protein Oats, Apple Cinnamon, 1kg | 27g Protein | Breakfast Cereals for Weight Management",
-   "price": 619.0,
-   "stars": 4.0,
-   "reviews": 25.0,
-   "badge": "100+",
-   "badge_floor": 100,
    "positions": {
     "protein oats": 26
    },
    "challenger": false
   },
   {
-   "asin": "B0F2TH1BYR",
-   "title": "Pintola 26g High Protein Caffè Mocha Oats 400g, No Refined Sugar, with Almonds, Raisins, Pumpkin & Chia Seeds, 9.6g Fibre, Rolled Oats, Breakfast Cereals",
-   "price": null,
+   "asin": "B0HN2DD66W",
+   "title": "Yogabar 20% High Protein Oats 1 Kg | Unflavoured | No added sugar |Breakfast Cereal with Wholegrains",
+   "price": 204.95,
+   "stars": null,
+   "reviews": null,
+   "badge": "400+",
+   "badge_floor": 400,
+   "positions": {
+    "high protein oats": 14
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0DGXYR911",
+   "title": "Alpino High Protein Super Oats Chocolate Flavour 2 kg (1 kg, Pack of 2) | 25 g Protein per 100 g | High in Fibre | Zero Added Sugar | Rolled Oats with Peanut Butter, Nuts & Seeds | Breakfast Cereal",
+   "price": 1019.0,
+   "stars": 4.2,
+   "reviews": 7176.0,
+   "badge": "300+",
+   "badge_floor": 300,
+   "positions": {
+    "protein oats": 9
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0H8YXL63W",
+   "title": "Tata Soulfull No Cook Millet Hi Protein Oats Berry Chia, 375g, 25g Plant Protein, High Fibre",
+   "price": 264.0,
+   "stars": 4.8,
+   "reviews": 5.0,
+   "badge": "200+",
+   "badge_floor": 200,
+   "positions": {
+    "protein oats": 27
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0GR9DHVLH",
+   "title": "GOAT Life Overnight Oats | 20g Protein | Cookies & Cream | Pack of 5 (75g) | High Fibre | Nutrient-Rich | No Sugar | Supports Weight Management & Muscle Recovery | Instant Breakfast",
+   "price": 599.0,
+   "stars": 4.2,
+   "reviews": 40.0,
+   "badge": "200+",
+   "badge_floor": 200,
+   "positions": {
+    "protein oats": 30
+   },
+   "challenger": false
+  },
+  {
+   "asin": "B0GWD1YDKQ",
+   "title": "MuscleBlaze High Protein Oats, Blue Tokai Cafe Mocha, 1kg | 26g Protein | Breakfast Cereals for Weight Management",
+   "price": 619.0,
    "stars": 4.1,
-   "reviews": 96.0,
+   "reviews": 121.0,
    "badge": "100+",
    "badge_floor": 100,
    "positions": {
-    "high protein oats": 35
+    "high protein oats": 23
    },
    "challenger": false
   }
  ],
  "sowhat": [
-  "Protein per rupee: Yogabar 26% Fruits, Nuts & Seeds gives the cheapest protein at ₹132 per 100 g, vs ₹263 for Doctor's Choice 28g Dark Choco Berry. A new launch priced under ₹132/100 g protein would lead the category on value.",
-  "Price bands: ₹400-549/kg holds about 66% of estimated top-10 revenue.",
-  "Concentration: the top two (Pintola 26g Dark Chocolate, Yogabar 26% Dark Chocolate) take about 74% of estimated top-10 revenue; the rest of the field is fragmented.",
-  "Discounting is the norm: 4 of 10 sell 20%+ below MRP, led by Yogabar Fruit & Nut (30% off), Yogabar Dark Choc (27% off), Pintola Dark Choc (23% off). Plan a launch price against these selling prices, not the MRPs."
+  "Protein per rupee: Yogabar 26% Dark Chocolate gives the cheapest protein at ₹138 per 100 g, vs ₹263 for Doctor's Choice 28g Dark Choco Berry. A new launch priced under ₹138/100 g protein would lead the category on value.",
+  "Price bands: ₹400-549/kg holds about 64% of estimated top-10 revenue.",
+  "Concentration: the top two (Pintola 26g Dark Chocolate, Yogabar 26% Dark Chocolate) take about 76% of estimated top-10 revenue; the rest of the field is fragmented.",
+  "Discounting is the norm: 3 of 10 sell 20%+ below MRP, led by Yogabar Dark Choc (27% off), Pintola Dark Choc (23% off), PRO.FITNESS 27g (23% off). Plan a launch price against these selling prices, not the MRPs."
  ],
  "price_bands": [
   {
    "band": "Under ₹400/kg",
-   "count": 2,
+   "count": 1,
    "labels": [
-    "Yogabar 26% Dark Chocolate",
-    "Yogabar 26% Fruits, Nuts & Seeds"
+    "Yogabar 26% Dark Chocolate"
    ],
-   "revenue_share_pct": 26.1
+   "revenue_share_pct": 26.0
   },
   {
    "band": "₹400-549/kg",
@@ -2928,7 +3289,7 @@
     "Saffola 25g High Protein Chocolate",
     "Alpino 27% Dark Chocolate"
    ],
-   "revenue_share_pct": 66.4
+   "revenue_share_pct": 64.0
   },
   {
    "band": "₹550-699/kg",
@@ -2937,7 +3298,7 @@
     "MuscleBlaze Cocoa Rich Chocolate",
     "PRO.FITNESS 27g Dark Chocolate"
    ],
-   "revenue_share_pct": 2.8
+   "revenue_share_pct": 2.7
   },
   {
    "band": "₹700+/kg",
@@ -2945,7 +3306,7 @@
    "labels": [
     "Doctor's Choice 28g Dark Choco Berry"
    ],
-   "revenue_share_pct": 3.8
+   "revenue_share_pct": 4.2
   }
  ]
 }
